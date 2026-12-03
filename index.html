@@ -8607,9 +8607,9 @@ body {
       </div>
 
       <div class="artworks-grid" aria-label="Interactive website artworks">
-        <a class="artwork-card artwork-card--filled" data-artwork-category="interactive-website" href="./crosswork-v325.html" target="_blank" rel="noopener noreferrer" aria-label="Open Crosswork interactive website in a new tab">
+        <a class="artwork-card artwork-card--filled artwork-card--crosswork" data-artwork-category="interactive-website" href="./crosswork-v325.html" target="_blank" rel="noopener noreferrer" aria-label="Open Crosswork interactive website in a new tab">
           <div class="artwork-card__thumb" aria-hidden="true">
-            <img src="./crosswork-thumbnail.webp" alt="" loading="lazy" decoding="async">
+            <img src="./crosswork-thumbnail-v4.png" alt="" loading="lazy" decoding="async" width="1672" height="941">
           </div>
           <div class="artwork-card__caption"><span class="artwork-card__index">01</span><div><h3>Crosswork</h3><p>Interactive 3D workspace and product configurator.</p></div></div>
         </a>
@@ -33032,6 +33032,26 @@ main.hero h1 {
 }
 /* Placeholder cards are not projects and should never reserve a grid row. */
 #artworks .artwork-card--placeholder { display: none !important; }
+/* Preserve the full Crosswork composition, including the logo and desk props. */
+#artworks .artwork-card--crosswork {
+  height: auto !important;
+  align-self: start;
+}
+#artworks .artwork-card--crosswork .artwork-card__thumb {
+  position: relative;
+  inset: auto;
+  margin: 14px 14px 0;
+  aspect-ratio: 1672 / 941;
+}
+#artworks .artwork-card--crosswork .artwork-card__thumb img {
+  object-fit: contain !important;
+  transform: none !important;
+}
+#artworks .artwork-card--crosswork .artwork-card__caption {
+  position: relative;
+  inset: auto;
+  margin: 16px;
+}
 </style>
 </body>
 </html>
