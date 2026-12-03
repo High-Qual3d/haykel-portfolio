@@ -1,0 +1,5054 @@
+{
+  "updated": "2026-12-03",
+  "author": "haykel-shaba",
+  "profile": "https://sketchfab.com/haykel1993",
+  "categories": [
+    {
+      "id": "interior-design",
+      "name": "Interior design",
+      "nameFr": "Design d’intérieur",
+      "translations": {
+        "en": "Interior design",
+        "fr": "Design d’intérieur",
+        "ar": "تصميم داخلي"
+      }
+    },
+    {
+      "id": "others",
+      "name": "Others",
+      "nameFr": "Autres",
+      "translations": {
+        "en": "Others",
+        "fr": "Autres",
+        "ar": "أخرى"
+      }
+    },
+    {
+      "id": "game-assets",
+      "name": "Game assets",
+      "nameFr": "Assets de jeu",
+      "translations": {
+        "en": "Game assets",
+        "fr": "Assets de jeu",
+        "ar": "عناصر الألعاب"
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "74e26862904e42e0b13026a7bdae4024",
+      "name": "events",
+      "url": "https://sketchfab.com/haykel1993/collections/events-74e26862904e42e0b13026a7bdae4024",
+      "count": 13
+    },
+    {
+      "id": "7a0495b1635f423f8b1fa84211544dbb",
+      "name": "Portfolio",
+      "url": "https://sketchfab.com/haykel1993/collections/portfolio-7a0495b1635f423f8b1fa84211544dbb",
+      "count": 39
+    },
+    {
+      "id": "4f9704c0e3774a2c94e94eda2eb7b495",
+      "name": "Game Art",
+      "url": "https://sketchfab.com/haykel1993/collections/game-art-4f9704c0e3774a2c94e94eda2eb7b495",
+      "count": 14
+    }
+  ],
+  "assets": [
+    {
+      "id": "11817c42d6dd48548791f335c4ab92c8",
+      "title": "Fantastic Environment lowpoly",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/11817c42d6dd48548791f335c4ab92c8.jpg",
+      "url": "https://sketchfab.com/models/11817c42d6dd48548791f335c4ab92c8",
+      "enabled": true,
+      "animated": false,
+      "faces": 37560,
+      "vertices": 20303,
+      "published": "2021-10-02T13:31:44.003750",
+      "license": "Standard",
+      "originalIndex": 40,
+      "translations": {
+        "fr": "Décor fantastique low poly",
+        "ar": "مشهد خيالي قليل المضلعات",
+        "en": "Fantastic Environment lowpoly"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 17332,
+        "likes": 577,
+        "ageDays": 1888,
+        "viewsPerDay": 9.180084745762711,
+        "likesPerDay": 0.305614406779661,
+        "engagement": 0.03329102238633741,
+        "adjustedEngagement": 0.033195564119382466,
+        "score": 91.55844155844154
+      }
+    },
+    {
+      "id": "d681eb1b75a54d579025f89d95adb7dd",
+      "title": "GAME HOME CENTER 🎮👾",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/d681eb1b75a54d579025f89d95adb7dd.jpg",
+      "url": "https://sketchfab.com/models/d681eb1b75a54d579025f89d95adb7dd",
+      "enabled": true,
+      "animated": false,
+      "faces": 90516,
+      "vertices": 51527,
+      "published": "2021-12-11T17:54:17.544623",
+      "license": "Standard",
+      "originalIndex": 33,
+      "translations": {
+        "fr": "Game Home Center",
+        "ar": "مركز Game Home",
+        "en": "GAME HOME CENTER 🎮👾"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 21588,
+        "likes": 608,
+        "ageDays": 1818,
+        "viewsPerDay": 11.874587458745875,
+        "likesPerDay": 0.33443344334433445,
+        "engagement": 0.028163794700759682,
+        "adjustedEngagement": 0.028110709780942236,
+        "score": 90.64935064935065
+      }
+    },
+    {
+      "id": "69060d537526432baa6185508b850d5c",
+      "title": "MY RESUME CHARACTER IN 3D",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/69060d537526432baa6185508b850d5c.jpg",
+      "url": "https://sketchfab.com/models/69060d537526432baa6185508b850d5c",
+      "enabled": true,
+      "animated": false,
+      "faces": 332758,
+      "vertices": 172071,
+      "published": "2021-10-16T19:58:26.833292",
+      "license": "Editorial",
+      "originalIndex": 37,
+      "translations": {
+        "fr": "Mon CV et mon personnage en 3D",
+        "ar": "سيرتي الذاتية وشخصيتي ثلاثية الأبعاد",
+        "en": "My 3D résumé character"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 16643,
+        "likes": 502,
+        "ageDays": 1874,
+        "viewsPerDay": 8.881003201707577,
+        "likesPerDay": 0.2678762006403415,
+        "engagement": 0.03016283122033287,
+        "adjustedEngagement": 0.030082128276239333,
+        "score": 89.0909090909091
+      }
+    },
+    {
+      "id": "a2b48441b99e4788b33879d822f746ea",
+      "title": "Fantasy Environment lowpoly",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/a2b48441b99e4788b33879d822f746ea.jpg",
+      "url": "https://sketchfab.com/models/a2b48441b99e4788b33879d822f746ea",
+      "enabled": true,
+      "animated": false,
+      "faces": 77808,
+      "vertices": 42043,
+      "published": "2021-10-12T20:28:17.111565",
+      "license": "Standard",
+      "originalIndex": 38,
+      "translations": {
+        "fr": "Environnement fantastique low poly",
+        "ar": "بيئة خيالية قليلة المضلعات",
+        "en": "Fantasy Environment lowpoly"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 21516,
+        "likes": 580,
+        "ageDays": 1878,
+        "viewsPerDay": 11.456869009584665,
+        "likesPerDay": 0.308839190628328,
+        "engagement": 0.02695668339840119,
+        "adjustedEngagement": 0.026909006001530126,
+        "score": 88.31168831168831
+      }
+    },
+    {
+      "id": "4b554cd71ff34170b6a68591d697aad7",
+      "title": "Stylized guns and weapons",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/4b554cd71ff34170b6a68591d697aad7.jpg",
+      "url": "https://sketchfab.com/models/4b554cd71ff34170b6a68591d697aad7",
+      "enabled": true,
+      "animated": true,
+      "faces": 16097,
+      "vertices": 8849,
+      "published": "2022-03-09T23:55:37.529411",
+      "license": "CC Attribution",
+      "originalIndex": 28,
+      "translations": {
+        "fr": "Armes et pistolets stylisés",
+        "ar": "أسلحة ومسدسات كرتونية",
+        "en": "Stylized guns and weapons"
+      },
+      "previousCategory": "props",
+      "performance": {
+        "views": 10645,
+        "likes": 316,
+        "ageDays": 1730,
+        "viewsPerDay": 6.1531791907514455,
+        "likesPerDay": 0.18265895953757225,
+        "engagement": 0.02968529826209488,
+        "adjustedEngagement": 0.02956399010973245,
+        "score": 86.23376623376625
+      }
+    },
+    {
+      "id": "84fda6861518407e962e7b84eecef19e",
+      "title": "🍕🚴 Pizza Delivery Boy city building motorbike",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb",
+        "4f9704c0e3774a2c94e94eda2eb7b495"
+      ],
+      "thumbnail": "assets/sketchfab/84fda6861518407e962e7b84eecef19e.jpg",
+      "url": "https://sketchfab.com/models/84fda6861518407e962e7b84eecef19e",
+      "enabled": true,
+      "animated": true,
+      "faces": 109393,
+      "vertices": 62014,
+      "published": "2020-07-09T20:16:45.783368",
+      "license": "Editorial",
+      "originalIndex": 79,
+      "translations": {
+        "fr": "Livreur de pizza et décor urbain",
+        "ar": "موصل بيتزا وبيئة مدينة",
+        "en": "Pizza delivery boy and city scene"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 82083,
+        "likes": 1107,
+        "ageDays": 2338,
+        "viewsPerDay": 35.1082121471343,
+        "likesPerDay": 0.47348160821214713,
+        "engagement": 0.01348634918314389,
+        "adjustedEngagement": 0.013490199600027685,
+        "score": 82.98701298701299
+      }
+    },
+    {
+      "id": "306355052f4042539b3c03f8f3bec444",
+      "title": "lowpoly Metro subway street assets",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/306355052f4042539b3c03f8f3bec444.jpg",
+      "url": "https://sketchfab.com/models/306355052f4042539b3c03f8f3bec444",
+      "enabled": true,
+      "animated": false,
+      "faces": 3158,
+      "vertices": 1876,
+      "published": "2020-09-22T19:31:21.645855",
+      "license": "Standard",
+      "originalIndex": 65,
+      "translations": {
+        "fr": "Éléments de station de métro",
+        "ar": "عناصر محطة مترو",
+        "en": "lowpoly Metro subway street assets"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 9977,
+        "likes": 310,
+        "ageDays": 2263,
+        "viewsPerDay": 4.4087494476358815,
+        "likesPerDay": 0.136986301369863,
+        "engagement": 0.031071464368046506,
+        "adjustedEngagement": 0.030928359008541746,
+        "score": 82.85714285714285
+      }
+    },
+    {
+      "id": "778a84f4c81d47ec901cd1d713a5d4f2",
+      "title": "Sony lab - The eco futur robot 🌱🤖",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/778a84f4c81d47ec901cd1d713a5d4f2.jpg",
+      "url": "https://sketchfab.com/models/778a84f4c81d47ec901cd1d713a5d4f2",
+      "enabled": true,
+      "animated": true,
+      "faces": 37478,
+      "vertices": 19415,
+      "published": "2021-02-28T23:05:54.073286",
+      "license": "Editorial",
+      "originalIndex": 50,
+      "translations": {
+        "fr": "Laboratoire Sony — robot écologique",
+        "ar": "مختبر Sony — روبوت بيئي",
+        "en": "Sony lab — eco-future robot"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 15961,
+        "likes": 378,
+        "ageDays": 2104,
+        "viewsPerDay": 7.5860266159695815,
+        "likesPerDay": 0.1796577946768061,
+        "engagement": 0.023682726646200112,
+        "adjustedEngagement": 0.02363894363545702,
+        "score": 82.79220779220779
+      }
+    },
+    {
+      "id": "8e1ba8a437c4460eaaa643953eaf79d0",
+      "title": "LOWPOLY CITY STREET PACK BUILDINGS STYLIZED",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb",
+        "4f9704c0e3774a2c94e94eda2eb7b495"
+      ],
+      "thumbnail": "assets/sketchfab/8e1ba8a437c4460eaaa643953eaf79d0.jpg",
+      "url": "https://sketchfab.com/models/8e1ba8a437c4460eaaa643953eaf79d0",
+      "enabled": true,
+      "animated": false,
+      "faces": 73186,
+      "vertices": 42579,
+      "published": "2020-08-24T10:07:04.454158",
+      "license": "CC Attribution",
+      "originalIndex": 70,
+      "translations": {
+        "fr": "Pack de bâtiments de ville stylisés",
+        "ar": "مجموعة مباني مدينة كرتونية",
+        "en": "LOWPOLY CITY STREET PACK BUILDINGS STYLIZED"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 77641,
+        "likes": 1041,
+        "ageDays": 2292,
+        "viewsPerDay": 33.87478184991274,
+        "likesPerDay": 0.45418848167539266,
+        "engagement": 0.013407864401540423,
+        "adjustedEngagement": 0.013412035782007888,
+        "score": 82.20779220779221
+      }
+    },
+    {
+      "id": "280c1ac77c3343fdb601ebac774dec51",
+      "title": "Ultimate stylized weapons pack- Lowpoly",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/280c1ac77c3343fdb601ebac774dec51.jpg",
+      "url": "https://sketchfab.com/models/280c1ac77c3343fdb601ebac774dec51",
+      "enabled": true,
+      "animated": false,
+      "faces": 82593,
+      "vertices": 45569,
+      "published": "2024-06-23T18:45:41.981725",
+      "license": "Sketchfab",
+      "originalIndex": 11,
+      "translations": {
+        "fr": "Pack complet d’armes stylisées",
+        "ar": "مجموعة أسلحة كرتونية شاملة",
+        "en": "Ultimate stylized weapons pack- Lowpoly"
+      },
+      "previousCategory": "props",
+      "performance": {
+        "views": 10462,
+        "likes": 205,
+        "ageDays": 893,
+        "viewsPerDay": 11.715565509518477,
+        "likesPerDay": 0.22956326987681971,
+        "engagement": 0.01959472376218696,
+        "adjustedEngagement": 0.01956685038146896,
+        "score": 82.20779220779221
+      }
+    },
+    {
+      "id": "1762f778eb094ab7a978d84b309e1732",
+      "title": "LOWPOLY CITY STREET PACK BUILDINGS STYLIZED",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/1762f778eb094ab7a978d84b309e1732.jpg",
+      "url": "https://sketchfab.com/models/1762f778eb094ab7a978d84b309e1732",
+      "enabled": true,
+      "animated": true,
+      "faces": 33053,
+      "vertices": 19217,
+      "published": "2020-10-31T16:31:30.638400",
+      "license": "Sketchfab",
+      "originalIndex": 58,
+      "translations": {
+        "fr": "Pack d’immeubles et rue stylisée",
+        "ar": "مجموعة مبان وشارع كرتوني",
+        "en": "LOWPOLY CITY STREET PACK BUILDINGS STYLIZED"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 63672,
+        "likes": 871,
+        "ageDays": 2224,
+        "viewsPerDay": 28.6294964028777,
+        "likesPerDay": 0.391636690647482,
+        "engagement": 0.013679482347028522,
+        "adjustedEngagement": 0.013684141531221777,
+        "score": 81.88311688311688
+      }
+    },
+    {
+      "id": "de48b1da8b344b378f6249933c9df81f",
+      "title": "🚅 Lowpoly Subway Metro Train Game lowpoly asset",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/de48b1da8b344b378f6249933c9df81f.jpg",
+      "url": "https://sketchfab.com/models/de48b1da8b344b378f6249933c9df81f",
+      "enabled": true,
+      "animated": false,
+      "faces": 11944,
+      "vertices": 7468,
+      "published": "2020-09-14T21:52:59.932546",
+      "license": "Editorial",
+      "originalIndex": 66,
+      "translations": {
+        "fr": "Métro et train — décor de jeu",
+        "ar": "مترو وقطار — بيئة لعبة",
+        "en": "🚅 Lowpoly Subway Metro Train Game lowpoly asset"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 56996,
+        "likes": 823,
+        "ageDays": 2271,
+        "viewsPerDay": 25.09731395860854,
+        "likesPerDay": 0.3623954205195949,
+        "engagement": 0.01443960979717875,
+        "adjustedEngagement": 0.014443482445864424,
+        "score": 81.81818181818181
+      }
+    },
+    {
+      "id": "2a6dd9eca98a4146bfa70abd2f531f53",
+      "title": "Stylized weapons pack-Lowpoly",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/2a6dd9eca98a4146bfa70abd2f531f53.jpg",
+      "url": "https://sketchfab.com/models/2a6dd9eca98a4146bfa70abd2f531f53",
+      "enabled": true,
+      "animated": false,
+      "faces": 43369,
+      "vertices": 23896,
+      "published": "2024-06-24T19:49:31.195115",
+      "license": "CC Attribution",
+      "originalIndex": 8,
+      "translations": {
+        "fr": "Pack d’armes stylisées",
+        "ar": "مجموعة أسلحة كرتونية",
+        "en": "Stylized weapons pack-Lowpoly"
+      },
+      "previousCategory": "props",
+      "performance": {
+        "views": 5910,
+        "likes": 143,
+        "ageDays": 892,
+        "viewsPerDay": 6.625560538116592,
+        "likesPerDay": 0.16031390134529147,
+        "engagement": 0.024196277495769882,
+        "adjustedEngagement": 0.02407072774194262,
+        "score": 81.68831168831169
+      }
+    },
+    {
+      "id": "1df3372a543e49d79bec2a1c8262fdf0",
+      "title": "Rabbit astraunot",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/1df3372a543e49d79bec2a1c8262fdf0.jpg",
+      "url": "https://sketchfab.com/models/1df3372a543e49d79bec2a1c8262fdf0",
+      "enabled": true,
+      "animated": false,
+      "faces": 76214,
+      "vertices": 38913,
+      "published": "2022-09-20T15:23:48.835665",
+      "license": "Standard",
+      "originalIndex": 25,
+      "translations": {
+        "fr": "Lapin astronaute",
+        "ar": "أرنب رائد فضاء",
+        "en": "Rabbit astronaut"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 6800,
+        "likes": 201,
+        "ageDays": 1535,
+        "viewsPerDay": 4.429967426710098,
+        "likesPerDay": 0.13094462540716612,
+        "engagement": 0.029558823529411766,
+        "adjustedEngagement": 0.029371749815807993,
+        "score": 81.55844155844156
+      }
+    },
+    {
+      "id": "d46e99b0d615448985a255884a658341",
+      "title": "CYBER PUNK NIGHT CITY LOWPOLY LIFE BUILDINGS FBX",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb",
+        "4f9704c0e3774a2c94e94eda2eb7b495"
+      ],
+      "thumbnail": "assets/sketchfab/d46e99b0d615448985a255884a658341.jpg",
+      "url": "https://sketchfab.com/models/d46e99b0d615448985a255884a658341",
+      "enabled": true,
+      "animated": true,
+      "faces": 18178,
+      "vertices": 10435,
+      "published": "2020-08-16T17:05:22.749846",
+      "license": "Standard",
+      "originalIndex": 72,
+      "translations": {
+        "fr": "Ville cyberpunk de nuit",
+        "ar": "مدينة سايبربانك ليلية",
+        "en": "CYBER PUNK NIGHT CITY LOWPOLY LIFE BUILDINGS FBX"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 59810,
+        "likes": 824,
+        "ageDays": 2300,
+        "viewsPerDay": 26.004347826086956,
+        "likesPerDay": 0.3582608695652174,
+        "engagement": 0.013776960374519311,
+        "adjustedEngagement": 0.013781757197948176,
+        "score": 81.16883116883116
+      }
+    },
+    {
+      "id": "c61f1b70816643bda65f2b024c864662",
+      "title": "VESPA BIKE DELIVERY PIZZA NEWSPAPER 🏍️ 🍕🗞️",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb",
+        "4f9704c0e3774a2c94e94eda2eb7b495"
+      ],
+      "thumbnail": "assets/sketchfab/c61f1b70816643bda65f2b024c864662.jpg",
+      "url": "https://sketchfab.com/models/c61f1b70816643bda65f2b024c864662",
+      "enabled": true,
+      "animated": true,
+      "faces": 50784,
+      "vertices": 26144,
+      "published": "2020-07-24T18:01:17.801599",
+      "license": "Editorial",
+      "originalIndex": 76,
+      "translations": {
+        "fr": "Livreurs en Vespa — pizzas et journaux",
+        "ar": "توصيل بفيسبا — بيتزا وصحف",
+        "en": "VESPA BIKE DELIVERY PIZZA NEWSPAPER 🏍️ 🍕🗞️"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 17188,
+        "likes": 377,
+        "ageDays": 2323,
+        "viewsPerDay": 7.3990529487731385,
+        "likesPerDay": 0.16229014205768402,
+        "engagement": 0.021933907377239936,
+        "adjustedEngagement": 0.021903347624310225,
+        "score": 80.58441558441558
+      }
+    },
+    {
+      "id": "cf723624ef1c400b98f540532391c61a",
+      "title": "OFFICE WORK DESK LOWPOLY BUREAU GAME ASSETS",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb",
+        "4f9704c0e3774a2c94e94eda2eb7b495"
+      ],
+      "thumbnail": "assets/sketchfab/cf723624ef1c400b98f540532391c61a.jpg",
+      "url": "https://sketchfab.com/models/cf723624ef1c400b98f540532391c61a",
+      "enabled": true,
+      "animated": true,
+      "faces": 7785,
+      "vertices": 4478,
+      "published": "2020-08-22T16:27:21.859307",
+      "license": "Standard",
+      "originalIndex": 71,
+      "translations": {
+        "fr": "Bureau de travail low poly",
+        "ar": "مكتب عمل قليل المضلعات",
+        "en": "Low-poly office desk"
+      },
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 46943,
+        "likes": 685,
+        "ageDays": 2294,
+        "viewsPerDay": 20.463382737576286,
+        "likesPerDay": 0.2986050566695728,
+        "engagement": 0.014592164966022622,
+        "adjustedEngagement": 0.01459654090362169,
+        "score": 80.0
+      }
+    },
+    {
+      "id": "774f28df235948bc8fb5660464f5408a",
+      "title": "Stylized Lowpoly modular city props buildings",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/774f28df235948bc8fb5660464f5408a.jpg",
+      "url": "https://sketchfab.com/models/774f28df235948bc8fb5660464f5408a",
+      "enabled": true,
+      "animated": true,
+      "faces": 17035,
+      "vertices": 10304,
+      "published": "2020-10-31T19:55:12.489498",
+      "license": "Standard",
+      "originalIndex": 57,
+      "translations": {
+        "fr": "Ville modulaire low poly",
+        "ar": "مدينة معيارية قليلة المضلعات",
+        "en": "Stylized Lowpoly modular city props buildings"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 16804,
+        "likes": 340,
+        "ageDays": 2224,
+        "viewsPerDay": 7.555755395683454,
+        "likesPerDay": 0.1528776978417266,
+        "engagement": 0.020233277791002143,
+        "adjustedEngagement": 0.0202120843427044,
+        "score": 78.96103896103895
+      }
+    },
+    {
+      "id": "035706936c1c434e9f9a28e15cf72401",
+      "title": "Bar store coffee shop interior lowpoly🍹🍸",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/035706936c1c434e9f9a28e15cf72401.jpg",
+      "url": "https://sketchfab.com/models/035706936c1c434e9f9a28e15cf72401",
+      "enabled": true,
+      "animated": true,
+      "faces": 19098,
+      "vertices": 10374,
+      "published": "2020-10-14T20:37:38.744911",
+      "license": "Standard",
+      "originalIndex": 60,
+      "translations": {
+        "fr": "Intérieur de café et bar low poly",
+        "ar": "تصميم داخلي لمقهى وبار قليل المضلعات",
+        "en": "Low-poly café and bar interior"
+      },
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 20900,
+        "likes": 364,
+        "ageDays": 2241,
+        "viewsPerDay": 9.32619366354306,
+        "likesPerDay": 0.16242748772869256,
+        "engagement": 0.017416267942583732,
+        "adjustedEngagement": 0.01741262255852739,
+        "score": 78.5064935064935
+      }
+    },
+    {
+      "id": "158ce4edfb7145cdbfe03fb7c5c49e3d",
+      "title": "High heels footwear shoes design woman",
+      "category": "others",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/158ce4edfb7145cdbfe03fb7c5c49e3d.jpg",
+      "url": "https://sketchfab.com/models/158ce4edfb7145cdbfe03fb7c5c49e3d",
+      "enabled": true,
+      "animated": false,
+      "faces": 1408218,
+      "vertices": 704851,
+      "published": "2018-02-27T16:58:52.935376",
+      "license": "Standard",
+      "originalIndex": 104,
+      "translations": {
+        "fr": "Chaussures à talons — design",
+        "ar": "تصميم أحذية بكعب عالٍ",
+        "en": "High heels footwear shoes design woman"
+      },
+      "previousCategory": "design",
+      "performance": {
+        "views": 14078,
+        "likes": 365,
+        "ageDays": 3201,
+        "viewsPerDay": 4.398000624804749,
+        "likesPerDay": 0.11402686660418619,
+        "engagement": 0.02592697826395795,
+        "adjustedEngagement": 0.02586155125751694,
+        "score": 77.98701298701299
+      }
+    },
+    {
+      "id": "08864112fa484647803ed88732a6db0e",
+      "title": "🏀Basketball playground game asset lowpoly city",
+      "category": "game-assets",
+      "collections": [
+        "4f9704c0e3774a2c94e94eda2eb7b495"
+      ],
+      "thumbnail": "assets/sketchfab/08864112fa484647803ed88732a6db0e.jpg",
+      "url": "https://sketchfab.com/models/08864112fa484647803ed88732a6db0e",
+      "enabled": true,
+      "animated": false,
+      "faces": 103263,
+      "vertices": 55610,
+      "published": "2020-05-29T22:09:57.427836",
+      "license": "Editorial",
+      "originalIndex": 86,
+      "translations": {
+        "fr": "Terrain de basketball urbain",
+        "ar": "ملعب كرة سلة حضري",
+        "en": "🏀Basketball playground game asset lowpoly city"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 54992,
+        "likes": 668,
+        "ageDays": 2379,
+        "viewsPerDay": 23.115594787725936,
+        "likesPerDay": 0.2807902480033628,
+        "engagement": 0.012147221414023858,
+        "adjustedEngagement": 0.012155395950937979,
+        "score": 77.66233766233766
+      }
+    },
+    {
+      "id": "ae14f595f5a544c2978a7c863eab31b1",
+      "title": "Stylized melee weapons and explosives",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/ae14f595f5a544c2978a7c863eab31b1.jpg",
+      "url": "https://sketchfab.com/models/ae14f595f5a544c2978a7c863eab31b1",
+      "enabled": true,
+      "animated": false,
+      "faces": 19724,
+      "vertices": 10743,
+      "published": "2024-06-23T18:34:11.275331",
+      "license": "Sketchfab",
+      "originalIndex": 12,
+      "translations": {
+        "fr": "Armes de mêlée et explosifs",
+        "ar": "أسلحة اشتباك ومتفجرات",
+        "en": "Stylized melee weapons and explosives"
+      },
+      "previousCategory": "props",
+      "performance": {
+        "views": 2540,
+        "likes": 85,
+        "ageDays": 893,
+        "viewsPerDay": 2.8443449048152294,
+        "likesPerDay": 0.09518477043673013,
+        "engagement": 0.03346456692913386,
+        "adjustedEngagement": 0.0328276794428315,
+        "score": 77.46753246753246
+      }
+    },
+    {
+      "id": "a889e86112834c41950d85a6d629fe77",
+      "title": "MUSIC CONCERT FESTIVAL DJ SCENE INSTRUMENT 🎶🎸",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb",
+        "4f9704c0e3774a2c94e94eda2eb7b495"
+      ],
+      "thumbnail": "assets/sketchfab/a889e86112834c41950d85a6d629fe77.jpg",
+      "url": "https://sketchfab.com/models/a889e86112834c41950d85a6d629fe77",
+      "enabled": true,
+      "animated": true,
+      "faces": 13530,
+      "vertices": 8289,
+      "published": "2020-07-16T18:04:27.876067",
+      "license": "Standard",
+      "originalIndex": 78,
+      "translations": {
+        "fr": "Scène de concert, DJ et instruments",
+        "ar": "مسرح حفلة ودي جي وآلات موسيقية",
+        "en": "MUSIC CONCERT FESTIVAL DJ SCENE INSTRUMENT 🎶🎸"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 54681,
+        "likes": 520,
+        "ageDays": 2331,
+        "viewsPerDay": 23.45817245817246,
+        "likesPerDay": 0.22308022308022307,
+        "engagement": 0.009509701724547832,
+        "adjustedEngagement": 0.009522737330992044,
+        "score": 75.97402597402598
+      }
+    },
+    {
+      "id": "01ab80da126a40ac875f55bd0b350508",
+      "title": "Sketchfab hub 3D model",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/01ab80da126a40ac875f55bd0b350508.jpg",
+      "url": "https://sketchfab.com/models/01ab80da126a40ac875f55bd0b350508",
+      "enabled": true,
+      "animated": true,
+      "faces": 73110,
+      "vertices": 39060,
+      "published": "2021-11-03T20:57:54.653434",
+      "license": "Standard",
+      "originalIndex": 35,
+      "translations": {
+        "fr": "Hub Sketchfab en 3D",
+        "ar": "مركز Sketchfab ثلاثي الأبعاد",
+        "en": "Sketchfab hub 3D model"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 5646,
+        "likes": 168,
+        "ageDays": 1856,
+        "viewsPerDay": 3.0420258620689653,
+        "likesPerDay": 0.09051724137931035,
+        "engagement": 0.02975557917109458,
+        "adjustedEngagement": 0.029527510220862363,
+        "score": 75.06493506493507
+      }
+    },
+    {
+      "id": "3880efea87dc443da5e8a94e6001c01a",
+      "title": "LOWPOLY CITY STREET PACK BUILDINGS STYLIZ",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/3880efea87dc443da5e8a94e6001c01a.jpg",
+      "url": "https://sketchfab.com/models/3880efea87dc443da5e8a94e6001c01a",
+      "enabled": true,
+      "animated": false,
+      "faces": 7002,
+      "vertices": 5180,
+      "published": "2022-10-03T17:31:45.171444",
+      "license": "Standard",
+      "originalIndex": 20,
+      "translations": {
+        "fr": "Immeubles de ville low poly",
+        "ar": "مباني مدينة قليلة المضلعات",
+        "en": "LOWPOLY CITY STREET PACK BUILDINGS STYLIZ"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 4940,
+        "likes": 138,
+        "ageDays": 1522,
+        "viewsPerDay": 3.245729303547963,
+        "likesPerDay": 0.09067017082785808,
+        "engagement": 0.027935222672064778,
+        "adjustedEngagement": 0.027711324152594276,
+        "score": 74.67532467532467
+      }
+    },
+    {
+      "id": "364ef949adb94443ae732a9547015a43",
+      "title": "Fashion shop store lowpoly assets",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/364ef949adb94443ae732a9547015a43.jpg",
+      "url": "https://sketchfab.com/models/364ef949adb94443ae732a9547015a43",
+      "enabled": true,
+      "animated": false,
+      "faces": 23517,
+      "vertices": 13180,
+      "published": "2022-01-19T18:40:00.334547",
+      "license": "Standard",
+      "originalIndex": 31,
+      "translations": {
+        "fr": "Boutique de mode low poly",
+        "ar": "متجر أزياء قليل المضلعات",
+        "en": "Fashion shop store lowpoly assets"
+      },
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 6332,
+        "likes": 169,
+        "ageDays": 1779,
+        "viewsPerDay": 3.559302979201799,
+        "likesPerDay": 0.09499718943226532,
+        "engagement": 0.026689829437776372,
+        "adjustedEngagement": 0.02653374902504278,
+        "score": 74.54545454545455
+      }
+    },
+    {
+      "id": "ad5bb12c879e455eb03c65ae8c39cefb",
+      "title": "Arena stadium clashball lowpoly",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/ad5bb12c879e455eb03c65ae8c39cefb.jpg",
+      "url": "https://sketchfab.com/models/ad5bb12c879e455eb03c65ae8c39cefb",
+      "enabled": true,
+      "animated": false,
+      "faces": 22244,
+      "vertices": 12549,
+      "published": "2024-06-24T15:48:06.672615",
+      "license": "Standard",
+      "originalIndex": 9,
+      "translations": {
+        "fr": "Arène Clashball",
+        "ar": "ساحة Clashball",
+        "en": "Arena stadium clashball lowpoly"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 4901,
+        "likes": 94,
+        "ageDays": 892,
+        "viewsPerDay": 5.494394618834081,
+        "likesPerDay": 0.10538116591928251,
+        "engagement": 0.01917975923280963,
+        "adjustedEngagement": 0.019129188908033425,
+        "score": 74.35064935064935
+      }
+    },
+    {
+      "id": "85fa2a828d404587a31f051d779961f8",
+      "title": "LOWPOLY BEACH POOL SUMMER SYLIZED ASSETS CARTOON",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/85fa2a828d404587a31f051d779961f8.jpg",
+      "url": "https://sketchfab.com/models/85fa2a828d404587a31f051d779961f8",
+      "enabled": true,
+      "animated": true,
+      "faces": 71846,
+      "vertices": 37682,
+      "published": "2020-06-04T20:33:45.141353",
+      "license": "Standard",
+      "originalIndex": 83,
+      "translations": {
+        "fr": "Plage et piscine estivale low poly",
+        "ar": "شاطئ ومسبح صيفي قليلا المضلعات",
+        "en": "LOWPOLY BEACH POOL SUMMER SYLIZED ASSETS CARTOON"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 13421,
+        "likes": 250,
+        "ageDays": 2373,
+        "viewsPerDay": 5.655710071639275,
+        "likesPerDay": 0.10535187526337969,
+        "engagement": 0.018627524029505998,
+        "adjustedEngagement": 0.01861290390718698,
+        "score": 74.28571428571429
+      }
+    },
+    {
+      "id": "c497ec84249e45608425b40c78ffc857",
+      "title": "italian city street cartoon stylized",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/c497ec84249e45608425b40c78ffc857.jpg",
+      "url": "https://sketchfab.com/models/c497ec84249e45608425b40c78ffc857",
+      "enabled": true,
+      "animated": false,
+      "faces": 201981,
+      "vertices": 104983,
+      "published": "2022-09-29T00:03:47.085121",
+      "license": "Standard",
+      "originalIndex": 23,
+      "translations": {
+        "fr": "Rue italienne stylisée",
+        "ar": "شارع إيطالي كرتوني",
+        "en": "italian city street cartoon stylized"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 4801,
+        "likes": 136,
+        "ageDays": 1526,
+        "viewsPerDay": 3.1461336828309308,
+        "likesPerDay": 0.0891218872870249,
+        "engagement": 0.028327431785044783,
+        "adjustedEngagement": 0.028089180520113274,
+        "score": 73.89610389610391
+      }
+    },
+    {
+      "id": "1fa079210e0e47b081c4d6cf7154adcb",
+      "title": "Bar restaurant interior design architecture",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/1fa079210e0e47b081c4d6cf7154adcb.jpg",
+      "url": "https://sketchfab.com/models/1fa079210e0e47b081c4d6cf7154adcb",
+      "enabled": true,
+      "animated": false,
+      "faces": 826327,
+      "vertices": 420030,
+      "published": "2017-08-24T10:10:01.029922",
+      "license": "Editorial",
+      "originalIndex": 142,
+      "translations": {
+        "fr": "Aménagement intérieur de bar-restaurant",
+        "ar": "تصميم داخلي لبار ومطعم",
+        "en": "Bar and restaurant interior design"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 23247,
+        "likes": 363,
+        "ageDays": 3388,
+        "viewsPerDay": 6.8615702479338845,
+        "likesPerDay": 0.10714285714285714,
+        "engagement": 0.015614918053942444,
+        "adjustedEngagement": 0.015619354680647414,
+        "score": 73.8961038961039
+      }
+    },
+    {
+      "id": "866939b35782415093e07c94352feb95",
+      "title": "Hyper casual game stylized pack 1",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/866939b35782415093e07c94352feb95.jpg",
+      "url": "https://sketchfab.com/models/866939b35782415093e07c94352feb95",
+      "enabled": true,
+      "animated": true,
+      "faces": 66585,
+      "vertices": 34934,
+      "published": "2022-09-28T21:51:53.471625",
+      "license": "Standard",
+      "originalIndex": 24,
+      "translations": {
+        "fr": "Pack de jeu hypercasual 1",
+        "ar": "مجموعة لعبة خفيفة ١",
+        "en": "Hyper casual game stylized pack 1"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 8493,
+        "likes": 153,
+        "ageDays": 1527,
+        "viewsPerDay": 5.56188605108055,
+        "likesPerDay": 0.10019646365422397,
+        "engagement": 0.018014835747085834,
+        "adjustedEngagement": 0.017998961215998505,
+        "score": 72.72727272727273
+      }
+    },
+    {
+      "id": "0cecba84fde14abe842dc6ce792c1478",
+      "title": "Character Animated city house bike moto",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/0cecba84fde14abe842dc6ce792c1478.jpg",
+      "url": "https://sketchfab.com/models/0cecba84fde14abe842dc6ce792c1478",
+      "enabled": true,
+      "animated": true,
+      "faces": 116871,
+      "vertices": 60985,
+      "published": "2020-09-25T23:43:15.677322",
+      "license": "Standard",
+      "originalIndex": 64,
+      "translations": {
+        "fr": "Personnages animés, ville et deux-roues",
+        "ar": "شخصيات متحركة ومدينة ودراجات",
+        "en": "Character Animated city house bike moto"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 6360,
+        "likes": 186,
+        "ageDays": 2260,
+        "viewsPerDay": 2.814159292035398,
+        "likesPerDay": 0.08230088495575222,
+        "engagement": 0.029245283018867925,
+        "adjustedEngagement": 0.029050321010692746,
+        "score": 72.66233766233766
+      }
+    },
+    {
+      "id": "79e92f6e75e24efaa4b194ff8f270787",
+      "title": "🏙️ Futurist cityscape asset moderncity ready",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/79e92f6e75e24efaa4b194ff8f270787.jpg",
+      "url": "https://sketchfab.com/models/79e92f6e75e24efaa4b194ff8f270787",
+      "enabled": true,
+      "animated": true,
+      "faces": 9557,
+      "vertices": 6279,
+      "published": "2020-08-09T16:39:58.029489",
+      "license": "Editorial",
+      "originalIndex": 74,
+      "translations": {
+        "fr": "Paysage urbain futuriste",
+        "ar": "مشهد مدينة مستقبلية",
+        "en": "Futuristic cityscape"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 12661,
+        "likes": 224,
+        "ageDays": 2307,
+        "viewsPerDay": 5.488079757260511,
+        "likesPerDay": 0.09709579540528826,
+        "engagement": 0.017692125424532027,
+        "adjustedEngagement": 0.017683964715075242,
+        "score": 71.55844155844156
+      }
+    },
+    {
+      "id": "a1dea4a2afbc4dd1aa59d31f1d178f26",
+      "title": "Adventure game assets",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/a1dea4a2afbc4dd1aa59d31f1d178f26.jpg",
+      "url": "https://sketchfab.com/models/a1dea4a2afbc4dd1aa59d31f1d178f26",
+      "enabled": true,
+      "animated": false,
+      "faces": 71236,
+      "vertices": 40797,
+      "published": "2022-10-16T14:23:37.142279",
+      "license": "Standard",
+      "originalIndex": 19,
+      "translations": {
+        "fr": "Assets de jeu d’aventure",
+        "ar": "عناصر لعبة مغامرات",
+        "en": "Adventure game assets"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 3940,
+        "likes": 114,
+        "ageDays": 1509,
+        "viewsPerDay": 2.6110006626905236,
+        "likesPerDay": 0.07554671968190854,
+        "engagement": 0.028934010152284265,
+        "adjustedEngagement": 0.028629968744820586,
+        "score": 70.97402597402598
+      }
+    },
+    {
+      "id": "3163e6fbd7564e4ea195ef28776b17f0",
+      "title": "CYBER_WAVE #RTJ4D",
+      "category": "game-assets",
+      "collections": [
+        "4f9704c0e3774a2c94e94eda2eb7b495"
+      ],
+      "thumbnail": "assets/sketchfab/3163e6fbd7564e4ea195ef28776b17f0.jpg",
+      "url": "https://sketchfab.com/models/3163e6fbd7564e4ea195ef28776b17f0",
+      "enabled": true,
+      "animated": true,
+      "faces": 279532,
+      "vertices": 146147,
+      "published": "2020-08-29T03:00:59.832526",
+      "license": "Editorial",
+      "originalIndex": 69,
+      "translations": {
+        "fr": "Cyber Wave — RTJ4D",
+        "ar": "Cyber Wave — RTJ4D",
+        "en": "CYBER_WAVE #RTJ4D"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 5488,
+        "likes": 166,
+        "ageDays": 2287,
+        "viewsPerDay": 2.3996501967643202,
+        "likesPerDay": 0.07258417140358549,
+        "engagement": 0.030247813411078718,
+        "adjustedEngagement": 0.030004487066763626,
+        "score": 70.97402597402598
+      }
+    },
+    {
+      "id": "dbb396c65c4140cb8e9f5c40a83e0f71",
+      "title": "Stylized metaverse scene",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/dbb396c65c4140cb8e9f5c40a83e0f71.jpg",
+      "url": "https://sketchfab.com/models/dbb396c65c4140cb8e9f5c40a83e0f71",
+      "enabled": true,
+      "animated": true,
+      "faces": 43809,
+      "vertices": 24833,
+      "published": "2023-05-04T12:56:24.953568",
+      "license": "Standard",
+      "originalIndex": 18,
+      "translations": {
+        "fr": "Scène de métavers stylisée",
+        "ar": "مشهد ميتافيرس كرتوني",
+        "en": "Stylized metaverse scene"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 2122,
+        "likes": 87,
+        "ageDays": 1309,
+        "viewsPerDay": 1.6210847975553857,
+        "likesPerDay": 0.06646294881588999,
+        "engagement": 0.040999057492931194,
+        "adjustedEngagement": 0.039903273505434364,
+        "score": 70.32467532467533
+      }
+    },
+    {
+      "id": "73de63c7cf3f4a238bb334976d4b58d2",
+      "title": "⚽Soccer football stadium game asset lowpoly city",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb",
+        "4f9704c0e3774a2c94e94eda2eb7b495"
+      ],
+      "thumbnail": "assets/sketchfab/73de63c7cf3f4a238bb334976d4b58d2.jpg",
+      "url": "https://sketchfab.com/models/73de63c7cf3f4a238bb334976d4b58d2",
+      "enabled": true,
+      "animated": false,
+      "faces": 99553,
+      "vertices": 53625,
+      "published": "2020-05-30T19:31:39.966488",
+      "license": "Standard",
+      "originalIndex": 84,
+      "translations": {
+        "fr": "Terrain de football urbain",
+        "ar": "ملعب كرة قدم حضري",
+        "en": "⚽Soccer football stadium game asset lowpoly city"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 24155,
+        "likes": 234,
+        "ageDays": 2378,
+        "viewsPerDay": 10.157695542472666,
+        "likesPerDay": 0.09840201850294365,
+        "engagement": 0.009687435313599668,
+        "adjustedEngagement": 0.009716144041602768,
+        "score": 70.1948051948052
+      }
+    },
+    {
+      "id": "8b518e925b214fd69b1a0c7481509d38",
+      "title": "Mario world environment",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/8b518e925b214fd69b1a0c7481509d38.jpg",
+      "url": "https://sketchfab.com/models/8b518e925b214fd69b1a0c7481509d38",
+      "enabled": true,
+      "animated": true,
+      "faces": 7429,
+      "vertices": 4238,
+      "published": "2020-10-18T17:29:46.434234",
+      "license": "Editorial",
+      "originalIndex": 59,
+      "translations": {
+        "fr": "Environnement du monde de Mario",
+        "ar": "بيئة عالم ماريو",
+        "en": "Mario world environment"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 26465,
+        "likes": 217,
+        "ageDays": 2237,
+        "viewsPerDay": 11.830576665176576,
+        "likesPerDay": 0.09700491729995529,
+        "engagement": 0.008199508785187984,
+        "adjustedEngagement": 0.008231322180654062,
+        "score": 69.61038961038962
+      }
+    },
+    {
+      "id": "9f5043953119461cb7143e82eec343bb",
+      "title": "vehicules lowpoly stylized cars 🚗",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/9f5043953119461cb7143e82eec343bb.jpg",
+      "url": "https://sketchfab.com/models/9f5043953119461cb7143e82eec343bb",
+      "enabled": true,
+      "animated": false,
+      "faces": 31265,
+      "vertices": 17020,
+      "published": "2024-05-22T16:14:42.172351",
+      "license": "Sketchfab",
+      "originalIndex": 14,
+      "translations": {
+        "fr": "Voitures stylisées low poly",
+        "ar": "سيارات كرتونية قليلة المضلعات",
+        "en": "Stylized low-poly vehicles"
+      },
+      "previousCategory": "props",
+      "performance": {
+        "views": 2416,
+        "likes": 67,
+        "ageDays": 925,
+        "viewsPerDay": 2.611891891891892,
+        "likesPerDay": 0.07243243243243243,
+        "engagement": 0.027731788079470198,
+        "adjustedEngagement": 0.027291364757184085,
+        "score": 69.28571428571428
+      }
+    },
+    {
+      "id": "e5895f78766c48068f87c3edca3e445e",
+      "title": "CAR STACK ARENA ASSETS 🔥🚗",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/e5895f78766c48068f87c3edca3e445e.jpg",
+      "url": "https://sketchfab.com/models/e5895f78766c48068f87c3edca3e445e",
+      "enabled": true,
+      "animated": false,
+      "faces": 101349,
+      "vertices": 56903,
+      "published": "2021-12-27T16:10:23.736912",
+      "license": "Sketchfab",
+      "originalIndex": 32,
+      "translations": {
+        "fr": "Arène Car Stack",
+        "ar": "ساحة Car Stack",
+        "en": "CAR STACK ARENA ASSETS 🔥🚗"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 10027,
+        "likes": 158,
+        "ageDays": 1802,
+        "viewsPerDay": 5.564372918978912,
+        "likesPerDay": 0.0876803551609323,
+        "engagement": 0.015757454871846016,
+        "adjustedEngagement": 0.015766275671874705,
+        "score": 68.7012987012987
+      }
+    },
+    {
+      "id": "baa8816ac9bc442fa2467dfc52843143",
+      "title": "Lowpoly stickmans characters (cartoon render)",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/baa8816ac9bc442fa2467dfc52843143.jpg",
+      "url": "https://sketchfab.com/models/baa8816ac9bc442fa2467dfc52843143",
+      "enabled": true,
+      "animated": false,
+      "faces": 51767,
+      "vertices": 27020,
+      "published": "2022-10-03T16:35:10.489199",
+      "license": "Standard",
+      "originalIndex": 21,
+      "translations": {
+        "fr": "Personnages stickman — rendu cartoon",
+        "ar": "شخصيات ستيكمان — عرض كرتوني",
+        "en": "Lowpoly stickmans characters (cartoon render)"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 8795,
+        "likes": 131,
+        "ageDays": 1522,
+        "viewsPerDay": 5.778580814717477,
+        "likesPerDay": 0.08607095926412615,
+        "engagement": 0.014894826606026151,
+        "adjustedEngagement": 0.014914567029688044,
+        "score": 68.05194805194805
+      }
+    },
+    {
+      "id": "fb68aa7385914c19b41c68f91072c2f6",
+      "title": "Stylized adventure character _ Ancient egypt",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/fb68aa7385914c19b41c68f91072c2f6.jpg",
+      "url": "https://sketchfab.com/models/fb68aa7385914c19b41c68f91072c2f6",
+      "enabled": true,
+      "animated": true,
+      "faces": 40612,
+      "vertices": 21480,
+      "published": "2021-08-12T16:35:23.925331",
+      "license": "Standard",
+      "originalIndex": 43,
+      "translations": {
+        "fr": "Aventurier — Égypte antique",
+        "ar": "مغامر — مصر القديمة",
+        "en": "Stylized adventure character _ Ancient egypt"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 7467,
+        "likes": 145,
+        "ageDays": 1939,
+        "viewsPerDay": 3.850954100051573,
+        "likesPerDay": 0.07478081485301702,
+        "engagement": 0.019418775947502343,
+        "adjustedEngagement": 0.019382195550294058,
+        "score": 67.20779220779221
+      }
+    },
+    {
+      "id": "984aeb63c48d4c3f86e93c811956aded",
+      "title": "Abstract Elephant sculpture anmial statue",
+      "category": "others",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/984aeb63c48d4c3f86e93c811956aded.jpg",
+      "url": "https://sketchfab.com/models/984aeb63c48d4c3f86e93c811956aded",
+      "enabled": true,
+      "animated": false,
+      "faces": 48360,
+      "vertices": 18178,
+      "published": "2017-08-22T13:25:28.509013",
+      "license": "Standard",
+      "originalIndex": 143,
+      "translations": {
+        "fr": "Éléphants — sculptures abstraites",
+        "ar": "فيلة — منحوتات تجريدية",
+        "en": "Abstract elephant sculptures"
+      },
+      "previousCategory": "design",
+      "performance": {
+        "views": 19070,
+        "likes": 277,
+        "ageDays": 3390,
+        "viewsPerDay": 5.625368731563422,
+        "likesPerDay": 0.08171091445427729,
+        "engagement": 0.014525432616675406,
+        "adjustedEngagement": 0.01453651923469354,
+        "score": 66.75324675324676
+      }
+    },
+    {
+      "id": "10c72ceacfd845e19fb8774205584575",
+      "title": "🏙️ Fututrist city buildings street assets game",
+      "category": "game-assets",
+      "collections": [
+        "4f9704c0e3774a2c94e94eda2eb7b495"
+      ],
+      "thumbnail": "assets/sketchfab/10c72ceacfd845e19fb8774205584575.jpg",
+      "url": "https://sketchfab.com/models/10c72ceacfd845e19fb8774205584575",
+      "enabled": true,
+      "animated": true,
+      "faces": 20212,
+      "vertices": 11644,
+      "published": "2020-08-15T17:29:19.995693",
+      "license": "Standard",
+      "originalIndex": 73,
+      "translations": {
+        "fr": "Ville futuriste — bâtiments et rues",
+        "ar": "مدينة مستقبلية — مبان وشوارع",
+        "en": "Futuristic city buildings and streets"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 7414,
+        "likes": 162,
+        "ageDays": 2301,
+        "viewsPerDay": 3.222077357670578,
+        "likesPerDay": 0.07040417209908735,
+        "engagement": 0.02185055300782304,
+        "adjustedEngagement": 0.021781351308101563,
+        "score": 66.42857142857143
+      }
+    },
+    {
+      "id": "f3e6683fafa54caf999eeb792c3abc58",
+      "title": "interior concept room wood architecture",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/f3e6683fafa54caf999eeb792c3abc58.jpg",
+      "url": "https://sketchfab.com/models/f3e6683fafa54caf999eeb792c3abc58",
+      "enabled": true,
+      "animated": false,
+      "faces": 632041,
+      "vertices": 320668,
+      "published": "2018-01-13T12:43:49.109140",
+      "license": "Editorial",
+      "originalIndex": 106,
+      "translations": {
+        "fr": "Chambre conceptuelle en bois",
+        "ar": "تصميم غرفة خشبية",
+        "en": "Wooden room concept"
+      },
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 4982,
+        "likes": 174,
+        "ageDays": 3246,
+        "viewsPerDay": 1.5348120764017252,
+        "likesPerDay": 0.053604436229205174,
+        "engagement": 0.03492573263749498,
+        "adjustedEngagement": 0.034566130210365045,
+        "score": 66.36363636363637
+      }
+    },
+    {
+      "id": "28211b7f32114c85b9b011fdf16f15b6",
+      "title": "FALL GUYS ANIMATED LOWPOLY CHARACTERS",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/28211b7f32114c85b9b011fdf16f15b6.jpg",
+      "url": "https://sketchfab.com/models/28211b7f32114c85b9b011fdf16f15b6",
+      "enabled": true,
+      "animated": true,
+      "faces": 30887,
+      "vertices": 16057,
+      "published": "2020-09-04T21:27:10.676271",
+      "license": "Editorial",
+      "originalIndex": 67,
+      "translations": {
+        "fr": "Personnages Fall Guys animés",
+        "ar": "شخصيات Fall Guys متحركة",
+        "en": "FALL GUYS ANIMATED LOWPOLY CHARACTERS"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 14965,
+        "likes": 175,
+        "ageDays": 2281,
+        "viewsPerDay": 6.560718982902236,
+        "likesPerDay": 0.07672073651907059,
+        "engagement": 0.011693952555963916,
+        "adjustedEngagement": 0.01172685520936443,
+        "score": 65.06493506493507
+      }
+    },
+    {
+      "id": "a60e0311ea18497f962ea436cee9d383",
+      "title": "Arena stadium roman greek clashball lowpoly",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/a60e0311ea18497f962ea436cee9d383.jpg",
+      "url": "https://sketchfab.com/models/a60e0311ea18497f962ea436cee9d383",
+      "enabled": true,
+      "animated": false,
+      "faces": 105059,
+      "vertices": 70880,
+      "published": "2024-06-25T11:49:25.378837",
+      "license": "Standard",
+      "originalIndex": 7,
+      "translations": {
+        "fr": "Arène gréco-romaine Clashball",
+        "ar": "ساحة Clashball اليونانية الرومانية",
+        "en": "Arena stadium roman greek clashball lowpoly"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 3205,
+        "likes": 60,
+        "ageDays": 891,
+        "viewsPerDay": 3.5970819304152637,
+        "likesPerDay": 0.06734006734006734,
+        "engagement": 0.0187207488299532,
+        "adjustedEngagement": 0.01865811610562032,
+        "score": 64.67532467532467
+      }
+    },
+    {
+      "id": "05f05decc0ee453591543b5dc3b7883b",
+      "title": "Pinpin scene 🐰",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/05f05decc0ee453591543b5dc3b7883b.jpg",
+      "url": "https://sketchfab.com/models/05f05decc0ee453591543b5dc3b7883b",
+      "enabled": true,
+      "animated": true,
+      "faces": 73504,
+      "vertices": 38474,
+      "published": "2022-09-15T15:00:43.275740",
+      "license": "CC Attribution",
+      "originalIndex": 26,
+      "translations": {
+        "fr": "Scène Pinpin",
+        "ar": "مشهد Pinpin",
+        "en": "Pinpin scene 🐰"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 2142,
+        "likes": 75,
+        "ageDays": 1540,
+        "viewsPerDay": 1.3909090909090909,
+        "likesPerDay": 0.048701298701298704,
+        "engagement": 0.0350140056022409,
+        "adjustedEngagement": 0.03419494813964102,
+        "score": 64.41558441558442
+      }
+    },
+    {
+      "id": "08e866ed66a94d8c8c335c2c735d54bb",
+      "title": "Frozen scene test",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/08e866ed66a94d8c8c335c2c735d54bb.jpg",
+      "url": "https://sketchfab.com/models/08e866ed66a94d8c8c335c2c735d54bb",
+      "enabled": true,
+      "animated": true,
+      "faces": 5672,
+      "vertices": 5500,
+      "published": "2020-07-22T21:59:52.672707",
+      "license": "Editorial",
+      "originalIndex": 77,
+      "translations": {
+        "fr": "Scène glacée — test",
+        "ar": "مشهد جليدي — تجربة",
+        "en": "Frozen scene test"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 9224,
+        "likes": 158,
+        "ageDays": 2325,
+        "viewsPerDay": 3.9673118279569892,
+        "likesPerDay": 0.06795698924731183,
+        "engagement": 0.017129228100607113,
+        "adjustedEngagement": 0.017124096281539592,
+        "score": 64.02597402597404
+      }
+    },
+    {
+      "id": "ca7a681f47a244f391907c51918251d3",
+      "title": "Stylized pistols guns lowpoly",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/ca7a681f47a244f391907c51918251d3.jpg",
+      "url": "https://sketchfab.com/models/ca7a681f47a244f391907c51918251d3",
+      "enabled": true,
+      "animated": false,
+      "faces": 19992,
+      "vertices": 10828,
+      "published": "2024-06-23T19:38:21.677542",
+      "license": "Standard",
+      "originalIndex": 10,
+      "translations": {
+        "fr": "Pistolets stylisés",
+        "ar": "مسدسات كرتونية",
+        "en": "Stylized pistols guns lowpoly"
+      },
+      "previousCategory": "props",
+      "performance": {
+        "views": 2137,
+        "likes": 52,
+        "ageDays": 893,
+        "viewsPerDay": 2.3930571108622622,
+        "likesPerDay": 0.05823068309070549,
+        "engagement": 0.024333177351427236,
+        "adjustedEngagement": 0.02398975133172783,
+        "score": 63.37662337662338
+      }
+    },
+    {
+      "id": "ca6ed9ab0dfe48db9cd7099b7e9d3660",
+      "title": "Bar Restaurant interior design",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/ca6ed9ab0dfe48db9cd7099b7e9d3660.jpg",
+      "url": "https://sketchfab.com/models/ca6ed9ab0dfe48db9cd7099b7e9d3660",
+      "enabled": true,
+      "animated": false,
+      "faces": 4868971,
+      "vertices": 3043264,
+      "published": "2017-08-08T14:07:44.027839",
+      "license": "Standard",
+      "originalIndex": 144,
+      "translations": {
+        "fr": "Intérieur de bar-restaurant",
+        "ar": "تصميم داخلي لبار ومطعم",
+        "en": "Bar and restaurant interior"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 14570,
+        "likes": 229,
+        "ageDays": 3404,
+        "viewsPerDay": 4.280258519388954,
+        "likesPerDay": 0.0672737955346651,
+        "engagement": 0.01571722717913521,
+        "adjustedEngagement": 0.01572359057457908,
+        "score": 62.922077922077925
+      }
+    },
+    {
+      "id": "e2ab5f0cddac4747b54d169ca1ee8174",
+      "title": "Exterior bar presenter cutwater",
+      "category": "interior-design",
+      "collections": [
+        "74e26862904e42e0b13026a7bdae4024"
+      ],
+      "thumbnail": "assets/sketchfab/e2ab5f0cddac4747b54d169ca1ee8174.jpg",
+      "url": "https://sketchfab.com/models/e2ab5f0cddac4747b54d169ca1ee8174",
+      "enabled": true,
+      "animated": false,
+      "faces": 130882,
+      "vertices": 71250,
+      "published": "2021-04-17T13:36:32.249015",
+      "license": "Standard",
+      "originalIndex": 49,
+      "translations": {
+        "fr": "Bar extérieur Cutwater",
+        "ar": "بار خارجي Cutwater",
+        "en": "Exterior bar presenter cutwater"
+      },
+      "plvCategory": "stands",
+      "previousCategory": "design",
+      "performance": {
+        "views": 1793,
+        "likes": 77,
+        "ageDays": 2056,
+        "viewsPerDay": 0.8720817120622568,
+        "likesPerDay": 0.03745136186770428,
+        "engagement": 0.04294478527607362,
+        "adjustedEngagement": 0.0415557705911649,
+        "score": 61.948051948051955
+      }
+    },
+    {
+      "id": "67c4d72317fe4da3b6da171e9f376921",
+      "title": "🛹 Skateboard playground game asset lowpoly city",
+      "category": "game-assets",
+      "collections": [
+        "4f9704c0e3774a2c94e94eda2eb7b495"
+      ],
+      "thumbnail": "assets/sketchfab/67c4d72317fe4da3b6da171e9f376921.jpg",
+      "url": "https://sketchfab.com/models/67c4d72317fe4da3b6da171e9f376921",
+      "enabled": true,
+      "animated": false,
+      "faces": 111530,
+      "vertices": 60288,
+      "published": "2020-05-30T17:33:26.757854",
+      "license": "Editorial",
+      "originalIndex": 85,
+      "translations": {
+        "fr": "Skatepark urbain",
+        "ar": "حديقة تزلج حضرية",
+        "en": "🛹 Skateboard playground game asset lowpoly city"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 8406,
+        "likes": 144,
+        "ageDays": 2378,
+        "viewsPerDay": 3.5349032800672835,
+        "likesPerDay": 0.060555088309503784,
+        "engagement": 0.017130620985010708,
+        "adjustedEngagement": 0.017124979276872225,
+        "score": 61.55844155844156
+      }
+    },
+    {
+      "id": "e24763dcb9a74c67addc9d2ad3e6ef13",
+      "title": "Lowpoly Hats Helmet Assets Among us characters",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/e24763dcb9a74c67addc9d2ad3e6ef13.jpg",
+      "url": "https://sketchfab.com/models/e24763dcb9a74c67addc9d2ad3e6ef13",
+      "enabled": true,
+      "animated": false,
+      "faces": 67266,
+      "vertices": 35930,
+      "published": "2020-09-26T01:04:31.095057",
+      "license": "Editorial",
+      "originalIndex": 63,
+      "translations": {
+        "fr": "Chapeaux et casques — Among Us",
+        "ar": "قبعات وخوذ — Among Us",
+        "en": "Lowpoly Hats Helmet Assets Among us characters"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 13573,
+        "likes": 148,
+        "ageDays": 2259,
+        "viewsPerDay": 6.008410801239487,
+        "likesPerDay": 0.06551571491810536,
+        "engagement": 0.010904000589405436,
+        "adjustedEngagement": 0.010946030405110448,
+        "score": 61.16883116883116
+      }
+    },
+    {
+      "id": "597652e1ce7c4331a5aa1b0db0105974",
+      "title": "🏗️🏢HOTEL TYCOON - Mobile game ⭐⭐⭐⭐⭐STAY TUNED",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/597652e1ce7c4331a5aa1b0db0105974.jpg",
+      "url": "https://sketchfab.com/models/597652e1ce7c4331a5aa1b0db0105974",
+      "enabled": true,
+      "animated": true,
+      "faces": 18927,
+      "vertices": 11521,
+      "published": "2021-09-05T22:36:52.145674",
+      "license": "Standard",
+      "originalIndex": 42,
+      "translations": {
+        "fr": "Hotel Tycoon — jeu mobile",
+        "ar": "Hotel Tycoon — لعبة هاتف",
+        "en": "Hotel Tycoon — mobile game"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 3741,
+        "likes": 92,
+        "ageDays": 1915,
+        "viewsPerDay": 1.9535248041775457,
+        "likesPerDay": 0.04804177545691906,
+        "engagement": 0.02459235498529805,
+        "adjustedEngagement": 0.02438559586802269,
+        "score": 60.51948051948052
+      }
+    },
+    {
+      "id": "b4c58b46b26a4422a06c9e3b54c5e39b",
+      "title": "Gas station game assets",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/b4c58b46b26a4422a06c9e3b54c5e39b.jpg",
+      "url": "https://sketchfab.com/models/b4c58b46b26a4422a06c9e3b54c5e39b",
+      "enabled": true,
+      "animated": false,
+      "faces": 142566,
+      "vertices": 73251,
+      "published": "2024-05-31T14:43:32.682544",
+      "license": "Sketchfab",
+      "originalIndex": 13,
+      "translations": {
+        "fr": "Station-service — décor de jeu",
+        "ar": "محطة وقود — بيئة لعبة",
+        "en": "Gas station game assets"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 1627,
+        "likes": 44,
+        "ageDays": 916,
+        "viewsPerDay": 1.7762008733624455,
+        "likesPerDay": 0.048034934497816595,
+        "engagement": 0.027043638598647817,
+        "adjustedEngagement": 0.026441849293037147,
+        "score": 60.51948051948052
+      }
+    },
+    {
+      "id": "cd43b16568a041d5aec3a51f8989dd6f",
+      "title": "💸💼 Money suitcase briefcase bag animated",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/cd43b16568a041d5aec3a51f8989dd6f.jpg",
+      "url": "https://sketchfab.com/models/cd43b16568a041d5aec3a51f8989dd6f",
+      "enabled": true,
+      "animated": true,
+      "faces": 856,
+      "vertices": 496,
+      "published": "2021-09-12T18:19:01.253305",
+      "license": "CC Attribution",
+      "originalIndex": 41,
+      "translations": {
+        "fr": "Mallette d’argent animée",
+        "ar": "حقيبة نقود متحركة",
+        "en": "💸💼 Money suitcase briefcase bag animated"
+      },
+      "previousCategory": "props",
+      "performance": {
+        "views": 8505,
+        "likes": 112,
+        "ageDays": 1908,
+        "viewsPerDay": 4.4575471698113205,
+        "likesPerDay": 0.05870020964360587,
+        "engagement": 0.01316872427983539,
+        "adjustedEngagement": 0.013209189277056962,
+        "score": 59.93506493506493
+      }
+    },
+    {
+      "id": "32ff6261888d485c88fbbf376c03d451",
+      "title": "SHOES FASHION DESIGN CLOTHES CONCEPT",
+      "category": "others",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/32ff6261888d485c88fbbf376c03d451.jpg",
+      "url": "https://sketchfab.com/models/32ff6261888d485c88fbbf376c03d451",
+      "enabled": true,
+      "animated": false,
+      "faces": 685028,
+      "vertices": 354406,
+      "published": "2020-04-20T22:25:37.088520",
+      "license": "Standard",
+      "originalIndex": 90,
+      "translations": {
+        "fr": "Chaussures — concept mode",
+        "ar": "أحذية — تصميم أزياء",
+        "en": "SHOES FASHION DESIGN CLOTHES CONCEPT"
+      },
+      "previousCategory": "design",
+      "performance": {
+        "views": 5844,
+        "likes": 121,
+        "ageDays": 2418,
+        "viewsPerDay": 2.4168734491315136,
+        "likesPerDay": 0.0500413564929694,
+        "engagement": 0.020704996577686516,
+        "adjustedEngagement": 0.020636788985376037,
+        "score": 59.67532467532468
+      }
+    },
+    {
+      "id": "02d45d5bbee4438fb00cc8217781932c",
+      "title": "Nouveautés Kronenbourg 2017/2018",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/02d45d5bbee4438fb00cc8217781932c.jpg",
+      "url": "https://sketchfab.com/models/02d45d5bbee4438fb00cc8217781932c",
+      "enabled": true,
+      "animated": false,
+      "faces": 1559248,
+      "vertices": 787087,
+      "published": "2017-08-29T07:47:53.103322",
+      "license": "CC Attribution",
+      "originalIndex": 139,
+      "translations": {
+        "fr": "Kronenbourg — nouveautés 2017/2018",
+        "ar": "Kronenbourg — مجموعة ٢٠١٧/٢٠١٨",
+        "en": "Kronenbourg — 2017/2018 collection"
+      },
+      "plvCategory": "displays",
+      "previousCategory": "design",
+      "performance": {
+        "views": 1821,
+        "likes": 115,
+        "ageDays": 3383,
+        "viewsPerDay": 0.5382796334614248,
+        "likesPerDay": 0.03399349689624594,
+        "engagement": 0.06315211422295441,
+        "adjustedEngagement": 0.06073142828166328,
+        "score": 59.155844155844164
+      }
+    },
+    {
+      "id": "2479ea18a8314982beababc29184998b",
+      "title": "HOTEL LOBBY RECEPTION - cartoon lowpoly assets",
+      "category": "game-assets",
+      "collections": [
+        "4f9704c0e3774a2c94e94eda2eb7b495"
+      ],
+      "thumbnail": "assets/sketchfab/2479ea18a8314982beababc29184998b.jpg",
+      "url": "https://sketchfab.com/models/2479ea18a8314982beababc29184998b",
+      "enabled": true,
+      "animated": true,
+      "faces": 56820,
+      "vertices": 29632,
+      "published": "2020-06-25T16:00:25.699263",
+      "license": "Editorial",
+      "originalIndex": 81,
+      "translations": {
+        "fr": "Réception et hall d’hôtel low poly",
+        "ar": "استقبال وردهة فندق قليلة المضلعات",
+        "en": "HOTEL LOBBY RECEPTION - cartoon lowpoly assets"
+      },
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 10662,
+        "likes": 130,
+        "ageDays": 2352,
+        "viewsPerDay": 4.533163265306122,
+        "likesPerDay": 0.055272108843537414,
+        "engagement": 0.012192834365034703,
+        "adjustedEngagement": 0.012234256990250431,
+        "score": 58.96103896103896
+      }
+    },
+    {
+      "id": "48799d21210849f9ab16a1064343805b",
+      "title": "The good experience_Exhibition test",
+      "category": "interior-design",
+      "collections": [
+        "74e26862904e42e0b13026a7bdae4024"
+      ],
+      "thumbnail": "assets/sketchfab/48799d21210849f9ab16a1064343805b.jpg",
+      "url": "https://sketchfab.com/models/48799d21210849f9ab16a1064343805b",
+      "enabled": true,
+      "animated": false,
+      "faces": 346990,
+      "vertices": 205470,
+      "published": "2024-08-30T17:34:39.132375",
+      "license": "Sketchfab",
+      "originalIndex": 5,
+      "translations": {
+        "fr": "Stand The Good Experience",
+        "ar": "جناح The Good Experience",
+        "en": "The Good Experience — exhibition stand"
+      },
+      "plvCategory": "stands",
+      "previousCategory": "design",
+      "performance": {
+        "views": 2848,
+        "likes": 44,
+        "ageDays": 825,
+        "viewsPerDay": 3.452121212121212,
+        "likesPerDay": 0.05333333333333334,
+        "engagement": 0.01544943820224719,
+        "adjustedEngagement": 0.015490187832115046,
+        "score": 58.7012987012987
+      }
+    },
+    {
+      "id": "2e9dfdfefdd0480494ab2dbcea0334d7",
+      "title": "Presentation characters Man Woman car phone 🚗",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/2e9dfdfefdd0480494ab2dbcea0334d7.jpg",
+      "url": "https://sketchfab.com/models/2e9dfdfefdd0480494ab2dbcea0334d7",
+      "enabled": true,
+      "animated": true,
+      "faces": 92500,
+      "vertices": 48504,
+      "published": "2021-06-15T17:07:26.477207",
+      "license": "Standard",
+      "originalIndex": 46,
+      "translations": {
+        "fr": "Personnages, voiture et téléphone",
+        "ar": "شخصيات وسيارة وهاتف",
+        "en": "Presentation characters Man Woman car phone 🚗"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 4003,
+        "likes": 92,
+        "ageDays": 1997,
+        "viewsPerDay": 2.0045067601402105,
+        "likesPerDay": 0.04606910365548322,
+        "engagement": 0.022982762927804146,
+        "adjustedEngagement": 0.022828436200115806,
+        "score": 58.63636363636363
+      }
+    },
+    {
+      "id": "c652d24d31c44fe98410c625d6edf2d8",
+      "title": "CABINE MARKET DESIGN STORE OUTDOOR FURNITURE",
+      "category": "interior-design",
+      "collections": [
+        "74e26862904e42e0b13026a7bdae4024"
+      ],
+      "thumbnail": "assets/sketchfab/c652d24d31c44fe98410c625d6edf2d8.jpg",
+      "url": "https://sketchfab.com/models/c652d24d31c44fe98410c625d6edf2d8",
+      "enabled": true,
+      "animated": false,
+      "faces": 51778,
+      "vertices": 26749,
+      "published": "2020-03-16T14:40:58.003435",
+      "license": "Editorial",
+      "originalIndex": 94,
+      "translations": {
+        "fr": "Kiosque commercial extérieur",
+        "ar": "كشك تجاري خارجي",
+        "en": "CABINE MARKET DESIGN STORE OUTDOOR FURNITURE"
+      },
+      "plvCategory": "stands",
+      "previousCategory": "design",
+      "performance": {
+        "views": 3365,
+        "likes": 100,
+        "ageDays": 2453,
+        "viewsPerDay": 1.3717896453322462,
+        "likesPerDay": 0.040766408479412965,
+        "engagement": 0.029717682020802376,
+        "adjustedEngagement": 0.02934056961878071,
+        "score": 58.506493506493506
+      }
+    },
+    {
+      "id": "7128e8d867724d869a16d9ca9c125e4e",
+      "title": "Bar restaurant scene interior design",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/7128e8d867724d869a16d9ca9c125e4e.jpg",
+      "url": "https://sketchfab.com/models/7128e8d867724d869a16d9ca9c125e4e",
+      "enabled": true,
+      "animated": true,
+      "faces": 1174941,
+      "vertices": 594033,
+      "published": "2017-07-11T14:22:16.659294",
+      "license": "Standard",
+      "originalIndex": 150,
+      "translations": {
+        "fr": "Scène intérieure de bar-restaurant",
+        "ar": "مشهد داخلي لبار ومطعم",
+        "en": "Bar and restaurant interior scene"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 5490,
+        "likes": 144,
+        "ageDays": 3432,
+        "viewsPerDay": 1.5996503496503496,
+        "likesPerDay": 0.04195804195804196,
+        "engagement": 0.02622950819672131,
+        "adjustedEngagement": 0.0260581527243426,
+        "score": 58.37662337662337
+      }
+    },
+    {
+      "id": "ab451693a7b947c18f9bcd94e8653307",
+      "title": "👨🎮 Lowpoly rigged STYLIZED GAME CHARACTER",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/ab451693a7b947c18f9bcd94e8653307.jpg",
+      "url": "https://sketchfab.com/models/ab451693a7b947c18f9bcd94e8653307",
+      "enabled": true,
+      "animated": true,
+      "faces": 33107,
+      "vertices": 16892,
+      "published": "2021-06-06T16:10:40.165884",
+      "license": "Standard",
+      "originalIndex": 47,
+      "translations": {
+        "fr": "Personnage de jeu stylisé articulé",
+        "ar": "شخصية لعبة كرتونية بهيكل تحريك",
+        "en": "Rigged stylized game character"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 7368,
+        "likes": 106,
+        "ageDays": 2006,
+        "viewsPerDay": 3.6729810568295114,
+        "likesPerDay": 0.05284147557328016,
+        "engagement": 0.014386536373507057,
+        "adjustedEngagement": 0.014416855078879909,
+        "score": 57.98701298701299
+      }
+    },
+    {
+      "id": "2c8378c4672c4bbdb992f7d31f7f4c87",
+      "title": "Interior architecture design decoration",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/2c8378c4672c4bbdb992f7d31f7f4c87.jpg",
+      "url": "https://sketchfab.com/models/2c8378c4672c4bbdb992f7d31f7f4c87",
+      "enabled": true,
+      "animated": false,
+      "faces": 582777,
+      "vertices": 305031,
+      "published": "2018-05-11T13:14:45.776226",
+      "license": "Standard",
+      "originalIndex": 101,
+      "translations": {
+        "fr": "Architecture intérieure classique",
+        "ar": "عمارة داخلية كلاسيكية",
+        "en": "Classic interior architecture"
+      },
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 4687,
+        "likes": 128,
+        "ageDays": 3128,
+        "viewsPerDay": 1.4984015345268542,
+        "likesPerDay": 0.04092071611253197,
+        "engagement": 0.027309579688500108,
+        "adjustedEngagement": 0.027086917428258857,
+        "score": 57.72727272727273
+      }
+    },
+    {
+      "id": "f996c2489cfc435eb79399ad1890f8e0",
+      "title": "WORLD MAP EARTH 3D HEIGHT",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/f996c2489cfc435eb79399ad1890f8e0.jpg",
+      "url": "https://sketchfab.com/models/f996c2489cfc435eb79399ad1890f8e0",
+      "enabled": true,
+      "animated": false,
+      "faces": 461407,
+      "vertices": 230921,
+      "published": "2020-11-17T13:27:17.022216",
+      "license": "Standard",
+      "originalIndex": 54,
+      "translations": {
+        "fr": "Carte du monde en relief",
+        "ar": "خريطة العالم المجسمة",
+        "en": "WORLD MAP EARTH 3D HEIGHT"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 65130,
+        "likes": 71,
+        "ageDays": 2207,
+        "viewsPerDay": 29.51064793837789,
+        "likesPerDay": 0.032170367014046214,
+        "engagement": 0.0010901274374328267,
+        "adjustedEngagement": 0.0011139824272432188,
+        "score": 56.038961038961034
+      }
+    },
+    {
+      "id": "e4de516c1a9c42b4b74717b88fda624b",
+      "title": "🍞Bakery interior architecture restaurant design",
+      "category": "interior-design",
+      "collections": [
+        "74e26862904e42e0b13026a7bdae4024"
+      ],
+      "thumbnail": "assets/sketchfab/e4de516c1a9c42b4b74717b88fda624b.jpg",
+      "url": "https://sketchfab.com/models/e4de516c1a9c42b4b74717b88fda624b",
+      "enabled": true,
+      "animated": false,
+      "faces": 2525154,
+      "vertices": 1313090,
+      "published": "2017-10-18T13:56:15.469221",
+      "license": "Editorial",
+      "originalIndex": 120,
+      "translations": {
+        "fr": "Intérieur de boulangerie",
+        "ar": "تصميم داخلي لمخبز",
+        "en": "Bakery interior design"
+      },
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 7633,
+        "likes": 138,
+        "ageDays": 3333,
+        "viewsPerDay": 2.29012901290129,
+        "likesPerDay": 0.041404140414041404,
+        "engagement": 0.018079392113192715,
+        "adjustedEngagement": 0.018060917332092998,
+        "score": 54.87012987012987
+      }
+    },
+    {
+      "id": "9e525b9786b649049a34c28c2c78a536",
+      "title": "Interior design interior architecture Decoration",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/9e525b9786b649049a34c28c2c78a536.jpg",
+      "url": "https://sketchfab.com/models/9e525b9786b649049a34c28c2c78a536",
+      "enabled": true,
+      "animated": true,
+      "faces": 1559273,
+      "vertices": 784898,
+      "published": "2020-03-05T17:00:26.302647",
+      "license": "Standard",
+      "originalIndex": 98,
+      "translations": {
+        "fr": "Intérieur résidentiel et décoration",
+        "ar": "تصميم وديكور داخلي سكني",
+        "en": "Residential interior design"
+      },
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 5492,
+        "likes": 102,
+        "ageDays": 2464,
+        "viewsPerDay": 2.228896103896104,
+        "likesPerDay": 0.041396103896103896,
+        "engagement": 0.018572469045884922,
+        "adjustedEngagement": 0.01853810331349699,
+        "score": 54.740259740259745
+      }
+    },
+    {
+      "id": "a9258e49d499449ab81b54e662f953d6",
+      "title": "container industrial interior concept cargo",
+      "category": "interior-design",
+      "collections": [
+        "74e26862904e42e0b13026a7bdae4024"
+      ],
+      "thumbnail": "assets/sketchfab/a9258e49d499449ab81b54e662f953d6.jpg",
+      "url": "https://sketchfab.com/models/a9258e49d499449ab81b54e662f953d6",
+      "enabled": true,
+      "animated": false,
+      "faces": 2193970,
+      "vertices": 1103820,
+      "published": "2017-09-12T09:27:18.170362",
+      "license": "Standard",
+      "originalIndex": 133,
+      "translations": {
+        "fr": "Conteneur industriel aménagé",
+        "ar": "حاوية صناعية مجهزة",
+        "en": "Converted industrial container"
+      },
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 5762,
+        "likes": 126,
+        "ageDays": 3369,
+        "viewsPerDay": 1.7102997922232117,
+        "likesPerDay": 0.037399821905609976,
+        "engagement": 0.021867407150295035,
+        "adjustedEngagement": 0.021778415852793442,
+        "score": 54.285714285714285
+      }
+    },
+    {
+      "id": "945d5b2469334b5b9107eb7f0c232594",
+      "title": "Solar Sails in progress Duck model",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb",
+        "4f9704c0e3774a2c94e94eda2eb7b495"
+      ],
+      "thumbnail": "assets/sketchfab/945d5b2469334b5b9107eb7f0c232594.jpg",
+      "url": "https://sketchfab.com/models/945d5b2469334b5b9107eb7f0c232594",
+      "enabled": true,
+      "animated": false,
+      "faces": 11285,
+      "vertices": 6217,
+      "published": "2020-08-30T23:36:14.892542",
+      "license": "Standard",
+      "originalIndex": 68,
+      "translations": {
+        "fr": "Solar Sails — personnage canard",
+        "ar": "Solar Sails — شخصية بطة",
+        "en": "Solar Sails — duck character"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 6796,
+        "likes": 97,
+        "ageDays": 2286,
+        "viewsPerDay": 2.972878390201225,
+        "likesPerDay": 0.04243219597550306,
+        "engagement": 0.014273101824602707,
+        "adjustedEngagement": 0.014307580297139669,
+        "score": 54.15584415584416
+      }
+    },
+    {
+      "id": "74e79704ff444da1a2670a6206da058b",
+      "title": "clouclou",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/74e79704ff444da1a2670a6206da058b.jpg",
+      "url": "https://sketchfab.com/models/74e79704ff444da1a2670a6206da058b",
+      "enabled": true,
+      "animated": false,
+      "faces": 973068,
+      "vertices": 486536,
+      "published": "2026-07-20T08:46:01.573123",
+      "license": "CC Attribution",
+      "originalIndex": 1,
+      "translations": {
+        "fr": "Nuage stylisé",
+        "ar": "سحابة بأسلوب كرتوني",
+        "en": "Stylized cloud study"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 56,
+        "likes": 4,
+        "ageDays": 136,
+        "viewsPerDay": 0.4117647058823529,
+        "likesPerDay": 0.029411764705882353,
+        "engagement": 0.07142857142857142,
+        "adjustedEngagement": 0.0363145751863792,
+        "score": 54.02597402597402
+      }
+    },
+    {
+      "id": "b84870fbb0b747f7a7670b99b28608df",
+      "title": "CAKE COCKTAILS FOOD DRINKS ASMR GAME DELICIOUS",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/b84870fbb0b747f7a7670b99b28608df.jpg",
+      "url": "https://sketchfab.com/models/b84870fbb0b747f7a7670b99b28608df",
+      "enabled": true,
+      "animated": true,
+      "faces": 45728,
+      "vertices": 23650,
+      "published": "2020-11-15T15:30:54.353993",
+      "license": "Standard",
+      "originalIndex": 56,
+      "translations": {
+        "fr": "Gâteaux, boissons et cocktails",
+        "ar": "كعك ومشروبات وكوكتيلات",
+        "en": "CAKE COCKTAILS FOOD DRINKS ASMR GAME DELICIOUS"
+      },
+      "previousCategory": "props",
+      "performance": {
+        "views": 1121,
+        "likes": 45,
+        "ageDays": 2209,
+        "viewsPerDay": 0.5074694431869624,
+        "likesPerDay": 0.020371208691715707,
+        "engagement": 0.04014272970561998,
+        "adjustedEngagement": 0.03821873360284615,
+        "score": 54.02597402597402
+      }
+    },
+    {
+      "id": "aca241a9a71444dbb0bb45275f8541a7",
+      "title": "War Of Wizard - Character Hero & Envrionment",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/aca241a9a71444dbb0bb45275f8541a7.jpg",
+      "url": "https://sketchfab.com/models/aca241a9a71444dbb0bb45275f8541a7",
+      "enabled": true,
+      "animated": true,
+      "faces": 35371,
+      "vertices": 20439,
+      "published": "2020-12-24T16:52:29.193865",
+      "license": "Standard",
+      "originalIndex": 53,
+      "translations": {
+        "fr": "War of Wizard — héros et environnement",
+        "ar": "War of Wizard — بطل وبيئة",
+        "en": "War of Wizard — hero and environment"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 1230,
+        "likes": 45,
+        "ageDays": 2170,
+        "viewsPerDay": 0.5668202764976958,
+        "likesPerDay": 0.020737327188940093,
+        "engagement": 0.036585365853658534,
+        "adjustedEngagement": 0.035086521600808385,
+        "score": 53.896103896103895
+      }
+    },
+    {
+      "id": "7c6725176930470bb3f0e08b50dbd88d",
+      "title": "Sacred book",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/7c6725176930470bb3f0e08b50dbd88d.jpg",
+      "url": "https://sketchfab.com/models/7c6725176930470bb3f0e08b50dbd88d",
+      "enabled": true,
+      "animated": false,
+      "faces": 15082,
+      "vertices": 8245,
+      "published": "2021-10-25T11:29:28.310813",
+      "license": "Standard",
+      "originalIndex": 36,
+      "translations": {
+        "fr": "Livre sacré",
+        "ar": "كتاب مقدس",
+        "en": "Sacred book"
+      },
+      "previousCategory": "props",
+      "performance": {
+        "views": 771,
+        "likes": 35,
+        "ageDays": 1865,
+        "viewsPerDay": 0.4134048257372654,
+        "likesPerDay": 0.01876675603217158,
+        "engagement": 0.04539559014267185,
+        "adjustedEngagement": 0.04209537741570052,
+        "score": 52.467532467532465
+      }
+    },
+    {
+      "id": "46c04bc7f5c64fea8fe679dc3733891d",
+      "title": "Greek fighters lowpoly rigged pack",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/46c04bc7f5c64fea8fe679dc3733891d.jpg",
+      "url": "https://sketchfab.com/models/46c04bc7f5c64fea8fe679dc3733891d",
+      "enabled": true,
+      "animated": false,
+      "faces": 62470,
+      "vertices": 32723,
+      "published": "2023-10-10T11:24:15.876671",
+      "license": "Sketchfab",
+      "originalIndex": 15,
+      "translations": {
+        "fr": "Combattants grecs articulés",
+        "ar": "مقاتلون يونانيون بهياكل تحريك",
+        "en": "Greek fighters lowpoly rigged pack"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 1074,
+        "likes": 30,
+        "ageDays": 1150,
+        "viewsPerDay": 0.9339130434782609,
+        "likesPerDay": 0.02608695652173913,
+        "engagement": 0.027932960893854747,
+        "adjustedEngagement": 0.026971953772636417,
+        "score": 52.40259740259741
+      }
+    },
+    {
+      "id": "8c1334d7cdd2479a80f913ad236edcaf",
+      "title": "Rigged monsters - pokemon creatures",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/8c1334d7cdd2479a80f913ad236edcaf.jpg",
+      "url": "https://sketchfab.com/models/8c1334d7cdd2479a80f913ad236edcaf",
+      "enabled": true,
+      "animated": false,
+      "faces": 62266,
+      "vertices": 32943,
+      "published": "2022-05-11T15:53:04.458548",
+      "license": "Standard",
+      "originalIndex": 27,
+      "translations": {
+        "fr": "Monstres articulés — créatures Pokémon",
+        "ar": "وحوش متحركة — مخلوقات بوكيمون",
+        "en": "Rigged monsters - pokemon creatures"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 3430,
+        "likes": 60,
+        "ageDays": 1667,
+        "viewsPerDay": 2.0575884823035393,
+        "likesPerDay": 0.035992801439712056,
+        "engagement": 0.01749271137026239,
+        "adjustedEngagement": 0.017468859413335737,
+        "score": 52.142857142857146
+      }
+    },
+    {
+      "id": "7c9366e4fd2048a288830e987736fbb2",
+      "title": "DRINKS COCKTAILS GLASSES LOWPOLY",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/7c9366e4fd2048a288830e987736fbb2.jpg",
+      "url": "https://sketchfab.com/models/7c9366e4fd2048a288830e987736fbb2",
+      "enabled": true,
+      "animated": false,
+      "faces": 2496,
+      "vertices": 1296,
+      "published": "2020-11-15T15:57:39.788039",
+      "license": "Standard",
+      "originalIndex": 55,
+      "translations": {
+        "fr": "Verres à cocktails low poly",
+        "ar": "كؤوس كوكتيل قليلة المضلعات",
+        "en": "DRINKS COCKTAILS GLASSES LOWPOLY"
+      },
+      "previousCategory": "props",
+      "performance": {
+        "views": 992,
+        "likes": 38,
+        "ageDays": 2209,
+        "viewsPerDay": 0.4490719782707107,
+        "likesPerDay": 0.017202354006337708,
+        "engagement": 0.038306451612903226,
+        "adjustedEngagement": 0.03632332759072816,
+        "score": 52.07792207792208
+      }
+    },
+    {
+      "id": "765a4b8d57224f48bebe4316ba1bd407",
+      "title": "KOI FISH - PARAMETRIC WOOD DESIGN CNC CUTTING",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/765a4b8d57224f48bebe4316ba1bd407.jpg",
+      "url": "https://sketchfab.com/models/765a4b8d57224f48bebe4316ba1bd407",
+      "enabled": true,
+      "animated": false,
+      "faces": 48280,
+      "vertices": 47328,
+      "published": "2020-06-08T21:32:45.290534",
+      "license": "Standard",
+      "originalIndex": 82,
+      "translations": {
+        "fr": "Poissons koï — sculpture bois CNC",
+        "ar": "أسماك كوي — منحوتة خشبية CNC",
+        "en": "KOI FISH - PARAMETRIC WOOD DESIGN CNC CUTTING"
+      },
+      "previousCategory": "design",
+      "performance": {
+        "views": 3292,
+        "likes": 74,
+        "ageDays": 2369,
+        "viewsPerDay": 1.3896158716758127,
+        "likesPerDay": 0.03123680878007598,
+        "engagement": 0.022478736330498177,
+        "adjustedEngagement": 0.022306920321071688,
+        "score": 51.298701298701296
+      }
+    },
+    {
+      "id": "797e2a3b0d34482b89c67e71f80acb05",
+      "title": "LUDO PIRATES ISLANDS GAME UNITY ASSETS ANIMATED",
+      "category": "game-assets",
+      "collections": [
+        "4f9704c0e3774a2c94e94eda2eb7b495"
+      ],
+      "thumbnail": "assets/sketchfab/797e2a3b0d34482b89c67e71f80acb05.jpg",
+      "url": "https://sketchfab.com/models/797e2a3b0d34482b89c67e71f80acb05",
+      "enabled": true,
+      "animated": true,
+      "faces": 77723,
+      "vertices": 42634,
+      "published": "2020-07-28T16:25:31.033806",
+      "license": "Standard",
+      "originalIndex": 75,
+      "translations": {
+        "fr": "Îles de pirates — jeu Ludo",
+        "ar": "جزر القراصنة — لعبة لودو",
+        "en": "LUDO PIRATES ISLANDS GAME UNITY ASSETS ANIMATED"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 4274,
+        "likes": 78,
+        "ageDays": 2319,
+        "viewsPerDay": 1.843035791289349,
+        "likesPerDay": 0.03363518758085381,
+        "engagement": 0.018249883013570427,
+        "adjustedEngagement": 0.01821332275470397,
+        "score": 50.90909090909091
+      }
+    },
+    {
+      "id": "8d490a555930488981211db7e691fc53",
+      "title": "Cloud 2",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/8d490a555930488981211db7e691fc53.jpg",
+      "url": "https://sketchfab.com/models/8d490a555930488981211db7e691fc53",
+      "enabled": true,
+      "animated": false,
+      "faces": 3860664,
+      "vertices": 1931590,
+      "published": "2026-07-19T12:51:31.500996",
+      "license": "Sketchfab",
+      "originalIndex": 2,
+      "translations": {
+        "fr": "Nuages 2",
+        "ar": "سحب ٢",
+        "en": "Cloud 2"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 23,
+        "likes": 3,
+        "ageDays": 137,
+        "viewsPerDay": 0.1678832116788321,
+        "likesPerDay": 0.021897810218978103,
+        "engagement": 0.13043478260869565,
+        "adjustedEngagement": 0.03792742869166793,
+        "score": 50.45454545454545
+      }
+    },
+    {
+      "id": "275bccbac1b84ce2b3bbde28b2bcc5c6",
+      "title": "Stylized Characters fighters greek style",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/275bccbac1b84ce2b3bbde28b2bcc5c6.jpg",
+      "url": "https://sketchfab.com/models/275bccbac1b84ce2b3bbde28b2bcc5c6",
+      "enabled": true,
+      "animated": true,
+      "faces": 103953,
+      "vertices": 54344,
+      "published": "2023-10-06T01:49:11.169300",
+      "license": "Sketchfab",
+      "originalIndex": 16,
+      "translations": {
+        "fr": "Personnages de combattants grecs",
+        "ar": "شخصيات مقاتلين يونانيين",
+        "en": "Stylized Characters fighters greek style"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 780,
+        "likes": 23,
+        "ageDays": 1154,
+        "viewsPerDay": 0.6759098786828422,
+        "likesPerDay": 0.01993067590987868,
+        "engagement": 0.029487179487179487,
+        "adjustedEngagement": 0.028028492873949037,
+        "score": 50.12987012987013
+      }
+    },
+    {
+      "id": "e13a3a97464a4a899077bba10249dab3",
+      "title": "Lowpoly stickman characters (stylized render)",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/e13a3a97464a4a899077bba10249dab3.jpg",
+      "url": "https://sketchfab.com/models/e13a3a97464a4a899077bba10249dab3",
+      "enabled": true,
+      "animated": true,
+      "faces": 51767,
+      "vertices": 27020,
+      "published": "2022-10-03T16:18:26.001054",
+      "license": "Standard",
+      "originalIndex": 22,
+      "translations": {
+        "fr": "Personnages stickman — rendu stylisé",
+        "ar": "شخصيات ستيكمان — عرض مبسط",
+        "en": "Lowpoly stickman characters (stylized render)"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 4033,
+        "likes": 54,
+        "ageDays": 1522,
+        "viewsPerDay": 2.6498028909329827,
+        "likesPerDay": 0.035479632063074903,
+        "engagement": 0.013389536325316143,
+        "adjustedEngagement": 0.013468442712091739,
+        "score": 49.99999999999999
+      }
+    },
+    {
+      "id": "4111ba0cc9144ca7b34f071ea27ffe60",
+      "title": "Lowpoly stylized weapons sword shield medieval",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/4111ba0cc9144ca7b34f071ea27ffe60.jpg",
+      "url": "https://sketchfab.com/models/4111ba0cc9144ca7b34f071ea27ffe60",
+      "enabled": true,
+      "animated": false,
+      "faces": 5860,
+      "vertices": 3119,
+      "published": "2020-09-29T20:35:58.092925",
+      "license": "Standard",
+      "originalIndex": 62,
+      "translations": {
+        "fr": "Épées et boucliers médiévaux",
+        "ar": "سيوف ودروع من العصور الوسطى",
+        "en": "Lowpoly stylized weapons sword shield medieval"
+      },
+      "previousCategory": "props",
+      "performance": {
+        "views": 954,
+        "likes": 34,
+        "ageDays": 2256,
+        "viewsPerDay": 0.4228723404255319,
+        "likesPerDay": 0.015070921985815602,
+        "engagement": 0.03563941299790356,
+        "adjustedEngagement": 0.03383783086250015,
+        "score": 49.35064935064935
+      }
+    },
+    {
+      "id": "149e2d9d8e5a4326b3c5eb3d7b52e142",
+      "title": "Interior decoration gold scene statue",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/149e2d9d8e5a4326b3c5eb3d7b52e142.jpg",
+      "url": "https://sketchfab.com/models/149e2d9d8e5a4326b3c5eb3d7b52e142",
+      "enabled": true,
+      "animated": false,
+      "faces": 1777292,
+      "vertices": 890388,
+      "published": "2018-04-11T09:49:47.811127",
+      "license": "Standard",
+      "originalIndex": 103,
+      "translations": {
+        "fr": "Intérieur doré et statue",
+        "ar": "تصميم داخلي ذهبي وتمثال",
+        "en": "Gold interior and statue"
+      },
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 1408,
+        "likes": 47,
+        "ageDays": 3158,
+        "viewsPerDay": 0.44585180493983534,
+        "likesPerDay": 0.014882837238758708,
+        "engagement": 0.033380681818181816,
+        "adjustedEngagement": 0.03227126905111084,
+        "score": 48.896103896103895
+      }
+    },
+    {
+      "id": "e8bb0b90242947e1aed5ac6965db7679",
+      "title": "Western Farmer",
+      "category": "game-assets",
+      "collections": [
+        "7a0495b1635f423f8b1fa84211544dbb"
+      ],
+      "thumbnail": "assets/sketchfab/e8bb0b90242947e1aed5ac6965db7679.jpg",
+      "url": "https://sketchfab.com/models/e8bb0b90242947e1aed5ac6965db7679",
+      "enabled": true,
+      "animated": false,
+      "faces": 27216,
+      "vertices": 15045,
+      "published": "2023-09-27T13:45:04.189467",
+      "license": "Sketchfab",
+      "originalIndex": 17,
+      "translations": {
+        "fr": "Ferme western",
+        "ar": "مزرعة بطابع الغرب الأمريكي",
+        "en": "Western Farmer"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 1853,
+        "likes": 34,
+        "ageDays": 1163,
+        "viewsPerDay": 1.5932932072227,
+        "likesPerDay": 0.029234737747205503,
+        "engagement": 0.01834862385321101,
+        "adjustedEngagement": 0.0182616864972223,
+        "score": 48.57142857142857
+      }
+    },
+    {
+      "id": "59c60ee6e71f4fae9a9aae2ba80416b3",
+      "title": "Furniture set interior architecture design",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/59c60ee6e71f4fae9a9aae2ba80416b3.jpg",
+      "url": "https://sketchfab.com/models/59c60ee6e71f4fae9a9aae2ba80416b3",
+      "enabled": true,
+      "animated": false,
+      "faces": 932379,
+      "vertices": 475351,
+      "published": "2017-09-05T13:42:26.286509",
+      "license": "Standard",
+      "originalIndex": 135,
+      "translations": {
+        "fr": "Ensemble de mobilier intérieur",
+        "ar": "مجموعة أثاث داخلي",
+        "en": "Interior furniture set"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 1435,
+        "likes": 47,
+        "ageDays": 3376,
+        "viewsPerDay": 0.42505924170616116,
+        "likesPerDay": 0.013921800947867298,
+        "engagement": 0.032752613240418116,
+        "adjustedEngagement": 0.031703631093860034,
+        "score": 47.14285714285714
+      }
+    },
+    {
+      "id": "1ca023d6fd3148f4bc51f8258dc76bff",
+      "title": "Fire Lowpoly animated",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/1ca023d6fd3148f4bc51f8258dc76bff.jpg",
+      "url": "https://sketchfab.com/models/1ca023d6fd3148f4bc51f8258dc76bff",
+      "enabled": true,
+      "animated": true,
+      "faces": 393,
+      "vertices": 252,
+      "published": "2020-10-04T13:03:09.006915",
+      "license": "Standard",
+      "originalIndex": 61,
+      "translations": {
+        "fr": "Feu animé low poly",
+        "ar": "نار متحركة قليلة المضلعات",
+        "en": "Fire Lowpoly animated"
+      },
+      "previousCategory": "props",
+      "performance": {
+        "views": 4222,
+        "likes": 61,
+        "ageDays": 2251,
+        "viewsPerDay": 1.8756108396268325,
+        "likesPerDay": 0.027099067081297203,
+        "engagement": 0.014448128848886783,
+        "adjustedEngagement": 0.01449909156156297,
+        "score": 46.62337662337662
+      }
+    },
+    {
+      "id": "ea2c350ece97427f85e4ddfb4371c4a3",
+      "title": "Stylized fennec animal _FNC COLLECTI₿LES 🦊",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/ea2c350ece97427f85e4ddfb4371c4a3.jpg",
+      "url": "https://sketchfab.com/models/ea2c350ece97427f85e4ddfb4371c4a3",
+      "enabled": true,
+      "animated": true,
+      "faces": 108873,
+      "vertices": 56843,
+      "published": "2021-10-10T10:41:42.808315",
+      "license": "Standard",
+      "originalIndex": 39,
+      "translations": {
+        "fr": "Fennec stylisé — FNC Collectibles",
+        "ar": "فنك كرتوني — FNC Collectibles",
+        "en": "Stylized fennec — FNC Collectibles"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 3054,
+        "likes": 49,
+        "ageDays": 1880,
+        "viewsPerDay": 1.624468085106383,
+        "likesPerDay": 0.026063829787234042,
+        "engagement": 0.016044531761624098,
+        "adjustedEngagement": 0.01606375197497627,
+        "score": 46.62337662337662
+      }
+    },
+    {
+      "id": "bb8b4374a21e42bc859a89c673d16edf",
+      "title": "présentoir - chupa chups donuts-",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/bb8b4374a21e42bc859a89c673d16edf.jpg",
+      "url": "https://sketchfab.com/models/bb8b4374a21e42bc859a89c673d16edf",
+      "enabled": true,
+      "animated": false,
+      "faces": 590508,
+      "vertices": 295575,
+      "published": "2017-11-20T16:30:23.522374",
+      "license": "CC Attribution",
+      "originalIndex": 109,
+      "translations": {
+        "fr": "Chupa Chups — présentoirs de donuts",
+        "ar": "Chupa Chups — حوامل عرض دونات",
+        "en": "Chupa Chups — donut displays"
+      },
+      "plvCategory": "displays",
+      "previousCategory": "design",
+      "performance": {
+        "views": 1964,
+        "likes": 48,
+        "ageDays": 3300,
+        "viewsPerDay": 0.5951515151515151,
+        "likesPerDay": 0.014545454545454545,
+        "engagement": 0.024439918533604887,
+        "adjustedEngagement": 0.02406253572145114,
+        "score": 45.0
+      }
+    },
+    {
+      "id": "c8c5ef2c5d564ba2932c3aaa31746388",
+      "title": "Car 4x4 offroad movable bar",
+      "category": "interior-design",
+      "collections": [
+        "74e26862904e42e0b13026a7bdae4024"
+      ],
+      "thumbnail": "assets/sketchfab/c8c5ef2c5d564ba2932c3aaa31746388.jpg",
+      "url": "https://sketchfab.com/models/c8c5ef2c5d564ba2932c3aaa31746388",
+      "enabled": true,
+      "animated": false,
+      "faces": 265328,
+      "vertices": 123808,
+      "published": "2020-03-28T13:33:19.023170",
+      "license": "Editorial",
+      "originalIndex": 91,
+      "translations": {
+        "fr": "4×4 et bar mobile",
+        "ar": "سيارة دفع رباعي وبار متنقل",
+        "en": "Car 4x4 offroad movable bar"
+      },
+      "plvCategory": "stands",
+      "previousCategory": "design",
+      "performance": {
+        "views": 608,
+        "likes": 24,
+        "ageDays": 2441,
+        "viewsPerDay": 0.24907824662023761,
+        "likesPerDay": 0.009832036050798854,
+        "engagement": 0.039473684210526314,
+        "adjustedEngagement": 0.0362501041371118,
+        "score": 44.41558441558441
+      }
+    },
+    {
+      "id": "8724ac38c42f44e285f730c95214a47d",
+      "title": "Cloud 1",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/8724ac38c42f44e285f730c95214a47d.jpg",
+      "url": "https://sketchfab.com/models/8724ac38c42f44e285f730c95214a47d",
+      "enabled": true,
+      "animated": false,
+      "faces": 3886720,
+      "vertices": 1942762,
+      "published": "2026-07-19T12:31:29.535161",
+      "license": "Sketchfab",
+      "originalIndex": 3,
+      "translations": {
+        "fr": "Nuages 1",
+        "ar": "سحب ١",
+        "en": "Cloud 1"
+      },
+      "previousCategory": "environments",
+      "performance": {
+        "views": 19,
+        "likes": 2,
+        "ageDays": 137,
+        "viewsPerDay": 0.1386861313868613,
+        "likesPerDay": 0.014598540145985401,
+        "engagement": 0.10526315789473684,
+        "adjustedEngagement": 0.030798938899791222,
+        "score": 44.09090909090909
+      }
+    },
+    {
+      "id": "ec5f487a8bc445afbcade2bffdb28ea3",
+      "title": "DECORATION FURNITURE INTERIOR DESIGN CHAIR TABLE",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/ec5f487a8bc445afbcade2bffdb28ea3.jpg",
+      "url": "https://sketchfab.com/models/ec5f487a8bc445afbcade2bffdb28ea3",
+      "enabled": true,
+      "animated": false,
+      "faces": 1518578,
+      "vertices": 745060,
+      "published": "2017-09-06T07:30:05.024261",
+      "license": "Standard",
+      "originalIndex": 134,
+      "translations": {
+        "fr": "Mobilier et décoration intérieure 1664",
+        "ar": "أثاث وديكور داخلي 1664",
+        "en": "1664 interior furniture and décor"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 909,
+        "likes": 33,
+        "ageDays": 3375,
+        "viewsPerDay": 0.2693333333333333,
+        "likesPerDay": 0.009777777777777778,
+        "engagement": 0.036303630363036306,
+        "adjustedEngagement": 0.03435587089105565,
+        "score": 44.02597402597402
+      }
+    },
+    {
+      "id": "f7f8cc1d45774d859248f1f163280c34",
+      "title": "CYBORG TORSO",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/f7f8cc1d45774d859248f1f163280c34.jpg",
+      "url": "https://sketchfab.com/models/f7f8cc1d45774d859248f1f163280c34",
+      "enabled": true,
+      "animated": false,
+      "faces": 16495,
+      "vertices": 8859,
+      "published": "2020-06-25T22:37:09.981926",
+      "license": "Standard",
+      "originalIndex": 80,
+      "translations": {
+        "fr": "Torse de cyborg",
+        "ar": "جذع سايبورغ",
+        "en": "CYBORG TORSO"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 2190,
+        "likes": 36,
+        "ageDays": 2352,
+        "viewsPerDay": 0.9311224489795918,
+        "likesPerDay": 0.015306122448979591,
+        "engagement": 0.01643835616438356,
+        "adjustedEngagement": 0.016447630449377797,
+        "score": 42.33766233766234
+      }
+    },
+    {
+      "id": "ac67e24539134db0aedd6eeed7a841f6",
+      "title": "Exhibit_AnheuserBucsh_20'",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/ac67e24539134db0aedd6eeed7a841f6.jpg",
+      "url": "https://sketchfab.com/models/ac67e24539134db0aedd6eeed7a841f6",
+      "enabled": true,
+      "animated": false,
+      "faces": 368291,
+      "vertices": 185244,
+      "published": "2020-03-13T17:05:32.976988",
+      "license": "CC Attribution",
+      "originalIndex": 95,
+      "translations": {
+        "fr": "Stand Anheuser-Busch — 20 pieds",
+        "ar": "جناح Anheuser-Busch — ٢٠ قدمًا",
+        "en": "Anheuser-Busch exhibition stand — 20 ft"
+      },
+      "plvCategory": "stands",
+      "previousCategory": "design",
+      "performance": {
+        "views": 296,
+        "likes": 22,
+        "ageDays": 2456,
+        "viewsPerDay": 0.12052117263843648,
+        "likesPerDay": 0.008957654723127036,
+        "engagement": 0.07432432432432433,
+        "adjustedEngagement": 0.05976028719463423,
+        "score": 41.94805194805195
+      }
+    },
+    {
+      "id": "32b9dcb5c9a34744b4bc110996e5f6e0",
+      "title": "The dream _ abstract scene",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/32b9dcb5c9a34744b4bc110996e5f6e0.jpg",
+      "url": "https://sketchfab.com/models/32b9dcb5c9a34744b4bc110996e5f6e0",
+      "enabled": true,
+      "animated": true,
+      "faces": 48911,
+      "vertices": 24706,
+      "published": "2021-11-06T23:10:02.699084",
+      "license": "Standard",
+      "originalIndex": 34,
+      "translations": {
+        "fr": "The Dream — scène abstraite",
+        "ar": "الحلم — مشهد تجريدي",
+        "en": "The dream _ abstract scene"
+      },
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 972,
+        "likes": 22,
+        "ageDays": 1853,
+        "viewsPerDay": 0.5245547760388559,
+        "likesPerDay": 0.011872638963842417,
+        "engagement": 0.02263374485596708,
+        "adjustedEngagement": 0.022075628478614884,
+        "score": 41.688311688311686
+      }
+    },
+    {
+      "id": "eda001e7d91b4c899d3dd33708d082e9",
+      "title": "Ephémère square - Stand conceptuel",
+      "category": "interior-design",
+      "collections": [
+        "74e26862904e42e0b13026a7bdae4024"
+      ],
+      "thumbnail": "assets/sketchfab/eda001e7d91b4c899d3dd33708d082e9.jpg",
+      "url": "https://sketchfab.com/models/eda001e7d91b4c899d3dd33708d082e9",
+      "enabled": true,
+      "animated": false,
+      "faces": 205603,
+      "vertices": 105620,
+      "published": "2024-08-02T14:08:33.610842",
+      "license": "Sketchfab",
+      "originalIndex": 6,
+      "translations": {
+        "fr": "Stand conceptuel Éphémère Square",
+        "ar": "جناح Éphémère Square التصوري",
+        "en": "Ephémère Square — concept stand"
+      },
+      "plvCategory": "stands",
+      "previousCategory": "design",
+      "performance": {
+        "views": 210,
+        "likes": 8,
+        "ageDays": 853,
+        "viewsPerDay": 0.246189917936694,
+        "likesPerDay": 0.009378663540445486,
+        "engagement": 0.0380952380952381,
+        "adjustedEngagement": 0.031177657190565016,
+        "score": 41.2987012987013
+      }
+    },
+    {
+      "id": "9884f0004deb4575b9b82ad12a2c12fe",
+      "title": "🐝 Beesigner - HIVE FIVE",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/9884f0004deb4575b9b82ad12a2c12fe.jpg",
+      "url": "https://sketchfab.com/models/9884f0004deb4575b9b82ad12a2c12fe",
+      "enabled": true,
+      "animated": true,
+      "faces": 343630,
+      "vertices": 175077,
+      "published": "2022-02-28T13:14:22.637917",
+      "license": "Standard",
+      "originalIndex": 29,
+      "translations": {
+        "fr": "Beesigner — HIVE FIVE",
+        "ar": "Beesigner — HIVE FIVE",
+        "en": "Beesigner — HIVE FIVE"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 686,
+        "likes": 19,
+        "ageDays": 1739,
+        "viewsPerDay": 0.39447958596894767,
+        "likesPerDay": 0.010925819436457734,
+        "engagement": 0.027696793002915453,
+        "adjustedEngagement": 0.026291442403403503,
+        "score": 40.84415584415584
+      }
+    },
+    {
+      "id": "d8f66d6992964d10a8fc62e0f8b2309a",
+      "title": "Astro character _ Among Us 2.0",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/d8f66d6992964d10a8fc62e0f8b2309a.jpg",
+      "url": "https://sketchfab.com/models/d8f66d6992964d10a8fc62e0f8b2309a",
+      "enabled": true,
+      "animated": false,
+      "faces": 1340,
+      "vertices": 680,
+      "published": "2021-08-11T13:11:37.874484",
+      "license": "Editorial",
+      "originalIndex": 44,
+      "translations": {
+        "fr": "Personnage astronaute — Among Us 2.0",
+        "ar": "شخصية رائد فضاء — Among Us 2.0",
+        "en": "Astro character _ Among Us 2.0"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 1127,
+        "likes": 23,
+        "ageDays": 1940,
+        "viewsPerDay": 0.5809278350515464,
+        "likesPerDay": 0.011855670103092783,
+        "engagement": 0.02040816326530612,
+        "adjustedEngagement": 0.02010193457952335,
+        "score": 40.519480519480524
+      }
+    },
+    {
+      "id": "006fcbf9afca4ce690a742d655445881",
+      "title": "Watch wrist time design luxury montre accessorie",
+      "category": "others",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/006fcbf9afca4ce690a742d655445881.jpg",
+      "url": "https://sketchfab.com/models/006fcbf9afca4ce690a742d655445881",
+      "enabled": true,
+      "animated": false,
+      "faces": 129012,
+      "vertices": 65942,
+      "published": "2020-04-22T01:27:56.509886",
+      "license": "Standard",
+      "originalIndex": 89,
+      "translations": {
+        "fr": "Montre de luxe",
+        "ar": "ساعة فاخرة",
+        "en": "Luxury wristwatch design"
+      },
+      "previousCategory": "design",
+      "performance": {
+        "views": 2072,
+        "likes": 35,
+        "ageDays": 2416,
+        "viewsPerDay": 0.8576158940397351,
+        "likesPerDay": 0.014486754966887417,
+        "engagement": 0.016891891891891893,
+        "adjustedEngagement": 0.01688078900970311,
+        "score": 40.45454545454545
+      }
+    },
+    {
+      "id": "e536aeb5488a42659b1c06c22db6d2dc",
+      "title": "Caissons 1664",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/e536aeb5488a42659b1c06c22db6d2dc.jpg",
+      "url": "https://sketchfab.com/models/e536aeb5488a42659b1c06c22db6d2dc",
+      "enabled": true,
+      "animated": false,
+      "faces": 11862,
+      "vertices": 6094,
+      "published": "2017-10-03T15:24:02.162485",
+      "license": "CC Attribution",
+      "originalIndex": 123,
+      "translations": {
+        "fr": "Caissons muraux 1664",
+        "ar": "وحدات حائط 1664",
+        "en": "1664 wall-mounted display boxes"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "design",
+      "performance": {
+        "views": 256,
+        "likes": 25,
+        "ageDays": 3348,
+        "viewsPerDay": 0.07646356033452807,
+        "likesPerDay": 0.007467144563918757,
+        "engagement": 0.09765625,
+        "adjustedEngagement": 0.07490189249740212,
+        "score": 40.25974025974026
+      }
+    },
+    {
+      "id": "967bbb1f7c6d4596ad49eafa71606685",
+      "title": "boutique store interior design",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/967bbb1f7c6d4596ad49eafa71606685.jpg",
+      "url": "https://sketchfab.com/models/967bbb1f7c6d4596ad49eafa71606685",
+      "enabled": true,
+      "animated": false,
+      "faces": 1592691,
+      "vertices": 804240,
+      "published": "2017-11-02T11:35:48.432257",
+      "license": "Editorial",
+      "originalIndex": 115,
+      "translations": {
+        "fr": "Aménagement intérieur de boutique",
+        "ar": "تصميم داخلي لمتجر",
+        "en": "Retail store interior"
+      },
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 2062,
+        "likes": 39,
+        "ageDays": 3318,
+        "viewsPerDay": 0.621458710066305,
+        "likesPerDay": 0.011754068716094032,
+        "engagement": 0.018913676042677012,
+        "adjustedEngagement": 0.0188090072752429,
+        "score": 39.935064935064936
+      }
+    },
+    {
+      "id": "c4ae3bacd0074ba0bf9a497e1a74a717",
+      "title": "TABLE CHAIR STOOL BAR FURNITURE INTERIOR HOME",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/c4ae3bacd0074ba0bf9a497e1a74a717.jpg",
+      "url": "https://sketchfab.com/models/c4ae3bacd0074ba0bf9a497e1a74a717",
+      "enabled": true,
+      "animated": false,
+      "faces": 233042,
+      "vertices": 115642,
+      "published": "2018-02-13T12:22:42.508650",
+      "license": "Editorial",
+      "originalIndex": 105,
+      "translations": {
+        "fr": "Bar, table et tabourets",
+        "ar": "بار وطاولة ومقاعد",
+        "en": "TABLE CHAIR STOOL BAR FURNITURE INTERIOR HOME"
+      },
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 1447,
+        "likes": 34,
+        "ageDays": 3215,
+        "viewsPerDay": 0.4500777604976672,
+        "likesPerDay": 0.010575427682737169,
+        "engagement": 0.023496890117484452,
+        "adjustedEngagement": 0.023054346301923177,
+        "score": 39.8051948051948
+      }
+    },
+    {
+      "id": "b4d68955c4924f7292756fbe676a09a6",
+      "title": "Furniture meuble interior outside garden wood",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/b4d68955c4924f7292756fbe676a09a6.jpg",
+      "url": "https://sketchfab.com/models/b4d68955c4924f7292756fbe676a09a6",
+      "enabled": true,
+      "animated": false,
+      "faces": 516,
+      "vertices": 288,
+      "published": "2017-11-07T15:55:56.787294",
+      "license": "Editorial",
+      "originalIndex": 112,
+      "translations": {
+        "fr": "Mobilier de jardin en bois",
+        "ar": "أثاث حديقة خشبي",
+        "en": "Wooden garden furniture"
+      },
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 954,
+        "likes": 29,
+        "ageDays": 3313,
+        "viewsPerDay": 0.28795653486266226,
+        "likesPerDay": 0.008753395713854513,
+        "engagement": 0.03039832285115304,
+        "adjustedEngagement": 0.029093997845422347,
+        "score": 39.740259740259745
+      }
+    },
+    {
+      "id": "52e4f76e46a54837996caa1b2b3ca85b",
+      "title": "Stand SUEZ",
+      "category": "interior-design",
+      "collections": [
+        "74e26862904e42e0b13026a7bdae4024"
+      ],
+      "thumbnail": "assets/sketchfab/52e4f76e46a54837996caa1b2b3ca85b.jpg",
+      "url": "https://sketchfab.com/models/52e4f76e46a54837996caa1b2b3ca85b",
+      "enabled": true,
+      "animated": false,
+      "faces": 848536,
+      "vertices": 830013,
+      "published": "2017-06-02T10:42:57.505123",
+      "license": "Sketchfab",
+      "originalIndex": 153,
+      "translations": {
+        "fr": "Stand SUEZ",
+        "ar": "جناح SUEZ",
+        "en": "SUEZ exhibition stand"
+      },
+      "plvCategory": "stands",
+      "previousCategory": "design",
+      "performance": {
+        "views": 478,
+        "likes": 18,
+        "ageDays": 3471,
+        "viewsPerDay": 0.13771247479112647,
+        "likesPerDay": 0.005185825410544511,
+        "engagement": 0.03765690376569038,
+        "adjustedEngagement": 0.03402261890843452,
+        "score": 37.532467532467535
+      }
+    },
+    {
+      "id": "87c7f6ba672c4564ab46997e43806cea",
+      "title": "Fond Bar Carlsberg",
+      "category": "interior-design",
+      "collections": [
+        "74e26862904e42e0b13026a7bdae4024"
+      ],
+      "thumbnail": "assets/sketchfab/87c7f6ba672c4564ab46997e43806cea.jpg",
+      "url": "https://sketchfab.com/models/87c7f6ba672c4564ab46997e43806cea",
+      "enabled": true,
+      "animated": false,
+      "faces": 913782,
+      "vertices": 801606,
+      "published": "2017-08-02T10:26:43.588720",
+      "license": "Sketchfab",
+      "originalIndex": 146,
+      "translations": {
+        "fr": "Fond de bar Carlsberg",
+        "ar": "خلفية بار Carlsberg",
+        "en": "Carlsberg back bar"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 428,
+        "likes": 17,
+        "ageDays": 3410,
+        "viewsPerDay": 0.12551319648093842,
+        "likesPerDay": 0.00498533724340176,
+        "engagement": 0.0397196261682243,
+        "adjustedEngagement": 0.0353505184262787,
+        "score": 37.27272727272727
+      }
+    },
+    {
+      "id": "2cedf035a7d747318a4445fd3c5baefa",
+      "title": "ADIDAS vending store interior commercial",
+      "category": "interior-design",
+      "collections": [
+        "74e26862904e42e0b13026a7bdae4024"
+      ],
+      "thumbnail": "assets/sketchfab/2cedf035a7d747318a4445fd3c5baefa.jpg",
+      "url": "https://sketchfab.com/models/2cedf035a7d747318a4445fd3c5baefa",
+      "enabled": true,
+      "animated": false,
+      "faces": 1623738,
+      "vertices": 844555,
+      "published": "2020-02-22T20:51:01.957714",
+      "license": "Editorial",
+      "originalIndex": 99,
+      "translations": {
+        "fr": "Présentoir commercial Adidas",
+        "ar": "وحدة عرض تجارية Adidas",
+        "en": "Adidas retail display"
+      },
+      "plvCategory": "stands",
+      "previousCategory": "design",
+      "performance": {
+        "views": 933,
+        "likes": 23,
+        "ageDays": 2476,
+        "viewsPerDay": 0.37681744749596124,
+        "likesPerDay": 0.009289176090468497,
+        "engagement": 0.02465166130760986,
+        "adjustedEngagement": 0.02387712848894013,
+        "score": 37.077922077922075
+      }
+    },
+    {
+      "id": "8bfbc9a5b52f43a89aebc8eb17e2b437",
+      "title": "Rooh_SoccerGift",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/8bfbc9a5b52f43a89aebc8eb17e2b437.jpg",
+      "url": "https://sketchfab.com/models/8bfbc9a5b52f43a89aebc8eb17e2b437",
+      "enabled": true,
+      "animated": true,
+      "faces": 141942,
+      "vertices": 87719,
+      "published": "2026-05-06T13:24:23.116831",
+      "license": "Sketchfab",
+      "originalIndex": 4,
+      "translations": {
+        "fr": "Coffret cadeau football Rooh",
+        "ar": "علبة هدية كرة قدم Rooh",
+        "en": "Rooh — football gift box"
+      },
+      "plvCategory": "packaging",
+      "previousCategory": "design",
+      "performance": {
+        "views": 49,
+        "likes": 2,
+        "ageDays": 211,
+        "viewsPerDay": 0.23222748815165878,
+        "likesPerDay": 0.009478672985781991,
+        "engagement": 0.04081632653061224,
+        "adjustedEngagement": 0.024597810262249366,
+        "score": 37.01298701298701
+      }
+    },
+    {
+      "id": "5e2fd85c711340a8a2984ceb42be5e84",
+      "title": "Bar design -Skoll-",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/5e2fd85c711340a8a2984ceb42be5e84.jpg",
+      "url": "https://sketchfab.com/models/5e2fd85c711340a8a2984ceb42be5e84",
+      "enabled": true,
+      "animated": false,
+      "faces": 431007,
+      "vertices": 264726,
+      "published": "2017-08-01T08:33:06.226589",
+      "license": "Sketchfab",
+      "originalIndex": 147,
+      "translations": {
+        "fr": "Bar Skoll",
+        "ar": "بار Skoll",
+        "en": "Skoll bar"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 262,
+        "likes": 13,
+        "ageDays": 3411,
+        "viewsPerDay": 0.07681031955438287,
+        "likesPerDay": 0.0038111990618586926,
+        "engagement": 0.04961832061068702,
+        "adjustedEngagement": 0.04051125339523524,
+        "score": 35.97402597402598
+      }
+    },
+    {
+      "id": "1c323948b3184f19813a2371fd731ab3",
+      "title": "chupa chups donuts sweets packaging",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/1c323948b3184f19813a2371fd731ab3.jpg",
+      "url": "https://sketchfab.com/models/1c323948b3184f19813a2371fd731ab3",
+      "enabled": true,
+      "animated": false,
+      "faces": 17270,
+      "vertices": 8832,
+      "published": "2017-11-27T09:44:02.042379",
+      "license": "Editorial",
+      "originalIndex": 108,
+      "translations": {
+        "fr": "Chupa Chups — emballage de donuts",
+        "ar": "Chupa Chups — عبوة دونات",
+        "en": "Chupa Chups — donut packaging"
+      },
+      "plvCategory": "packaging",
+      "previousCategory": "design",
+      "performance": {
+        "views": 733,
+        "likes": 21,
+        "ageDays": 3293,
+        "viewsPerDay": 0.22259337989675068,
+        "likesPerDay": 0.006377163680534467,
+        "engagement": 0.0286493860845839,
+        "adjustedEngagement": 0.02720897206371567,
+        "score": 35.649350649350644
+      }
+    },
+    {
+      "id": "5aba915c2aa74742810d905e2f095464",
+      "title": "LAND ROVER CAR 4x4 DEFENDER OFFROAD",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/5aba915c2aa74742810d905e2f095464.jpg",
+      "url": "https://sketchfab.com/models/5aba915c2aa74742810d905e2f095464",
+      "enabled": true,
+      "animated": false,
+      "faces": 251200,
+      "vertices": 109483,
+      "published": "2020-03-19T21:34:35.161322",
+      "license": "Editorial",
+      "originalIndex": 92,
+      "translations": {
+        "fr": "Land Rover Defender tout-terrain",
+        "ar": "لاند روفر ديفندر للطرق الوعرة",
+        "en": "LAND ROVER CAR 4x4 DEFENDER OFFROAD"
+      },
+      "previousCategory": "props",
+      "performance": {
+        "views": 2078,
+        "likes": 27,
+        "ageDays": 2450,
+        "viewsPerDay": 0.8481632653061224,
+        "likesPerDay": 0.011020408163265306,
+        "engagement": 0.012993262752646775,
+        "adjustedEngagement": 0.0131611908765267,
+        "score": 35.38961038961039
+      }
+    },
+    {
+      "id": "c62d6ab27467421ca1f22b3bc95b337f",
+      "title": "bustes david _ print",
+      "category": "others",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/c62d6ab27467421ca1f22b3bc95b337f.jpg",
+      "url": "https://sketchfab.com/models/c62d6ab27467421ca1f22b3bc95b337f",
+      "enabled": true,
+      "animated": false,
+      "faces": 143112,
+      "vertices": 71558,
+      "published": "2022-02-18T15:32:04.162183",
+      "license": "Standard",
+      "originalIndex": 30,
+      "translations": {
+        "fr": "Bustes de David — impression 3D",
+        "ar": "تماثيل نصفية لداود — طباعة ثلاثية الأبعاد",
+        "en": "David busts — 3D print"
+      },
+      "previousCategory": "design",
+      "performance": {
+        "views": 1689,
+        "likes": 19,
+        "ageDays": 1749,
+        "viewsPerDay": 0.9656946826758147,
+        "likesPerDay": 0.010863350485991996,
+        "engagement": 0.011249259917110717,
+        "adjustedEngagement": 0.011551187104010706,
+        "score": 34.935064935064936
+      }
+    },
+    {
+      "id": "f258538a1a2f42ed83231f2ea0ff70eb",
+      "title": "Etageres Carlsberg",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/f258538a1a2f42ed83231f2ea0ff70eb.jpg",
+      "url": "https://sketchfab.com/models/f258538a1a2f42ed83231f2ea0ff70eb",
+      "enabled": true,
+      "animated": false,
+      "faces": 40891,
+      "vertices": 36195,
+      "published": "2017-08-29T15:06:05.513776",
+      "license": "Sketchfab",
+      "originalIndex": 138,
+      "translations": {
+        "fr": "Étagères Carlsberg",
+        "ar": "رفوف Carlsberg",
+        "en": "Carlsberg shelves"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 222,
+        "likes": 12,
+        "ageDays": 3383,
+        "viewsPerDay": 0.0656222287910139,
+        "likesPerDay": 0.0035471475022169673,
+        "engagement": 0.05405405405405406,
+        "adjustedEngagement": 0.04243811717104085,
+        "score": 34.41558441558442
+      }
+    },
+    {
+      "id": "5d902a6aeb394a499e7f8e61e96afc59",
+      "title": "XO - friendly couch pour le concours ibis style",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/5d902a6aeb394a499e7f8e61e96afc59.jpg",
+      "url": "https://sketchfab.com/models/5d902a6aeb394a499e7f8e61e96afc59",
+      "enabled": true,
+      "animated": true,
+      "faces": 330948,
+      "vertices": 165128,
+      "published": "2018-05-19T15:51:22.537281",
+      "license": "CC Attribution",
+      "originalIndex": 100,
+      "translations": {
+        "fr": "XO — canapé pour Ibis Styles",
+        "ar": "XO — أريكة لـ Ibis Styles",
+        "en": "XO — friendly couch for Ibis Styles"
+      },
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 85,
+        "likes": 13,
+        "ageDays": 3120,
+        "viewsPerDay": 0.027243589743589744,
+        "likesPerDay": 0.004166666666666667,
+        "engagement": 0.15294117647058825,
+        "adjustedEngagement": 0.07927066880581166,
+        "score": 33.896103896103895
+      }
+    },
+    {
+      "id": "0d60a465474143d194ba4425771d3c09",
+      "title": "Entrée festival des vielles charrues",
+      "category": "interior-design",
+      "collections": [
+        "74e26862904e42e0b13026a7bdae4024"
+      ],
+      "thumbnail": "assets/sketchfab/0d60a465474143d194ba4425771d3c09.jpg",
+      "url": "https://sketchfab.com/models/0d60a465474143d194ba4425771d3c09",
+      "enabled": true,
+      "animated": false,
+      "faces": 131369,
+      "vertices": 87989,
+      "published": "2017-07-28T12:16:00.555398",
+      "license": "Sketchfab",
+      "originalIndex": 148,
+      "translations": {
+        "fr": "Entrée du festival des Vieilles Charrues",
+        "ar": "مدخل مهرجان Vieilles Charrues",
+        "en": "Vieilles Charrues festival entrance"
+      },
+      "plvCategory": "stands",
+      "previousCategory": "design",
+      "performance": {
+        "views": 538,
+        "likes": 16,
+        "ageDays": 3415,
+        "viewsPerDay": 0.1575402635431918,
+        "likesPerDay": 0.004685212298682284,
+        "engagement": 0.02973977695167286,
+        "adjustedEngagement": 0.02768820333710839,
+        "score": 33.83116883116883
+      }
+    },
+    {
+      "id": "be87d48e42334d25a4b48cdc40df4300",
+      "title": "DOOR HANDLES DISPLAY STAND",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/be87d48e42334d25a4b48cdc40df4300.jpg",
+      "url": "https://sketchfab.com/models/be87d48e42334d25a4b48cdc40df4300",
+      "enabled": true,
+      "animated": false,
+      "faces": 123826,
+      "vertices": 63377,
+      "published": "2018-05-08T13:15:28.654354",
+      "license": "Standard",
+      "originalIndex": 102,
+      "translations": {
+        "fr": "Présentoir de poignées de porte",
+        "ar": "حامل عرض مقابض الأبواب",
+        "en": "DOOR HANDLES DISPLAY STAND"
+      },
+      "plvCategory": "displays",
+      "previousCategory": "design",
+      "performance": {
+        "views": 796,
+        "likes": 17,
+        "ageDays": 3131,
+        "viewsPerDay": 0.2542318748003833,
+        "likesPerDay": 0.005429575215586075,
+        "engagement": 0.02135678391959799,
+        "adjustedEngagement": 0.020831555501199948,
+        "score": 32.14285714285714
+      }
+    },
+    {
+      "id": "5b3f91cfb42e42c8880871b9c2e1e670",
+      "title": "Decathlon 3D catalogue",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/5b3f91cfb42e42c8880871b9c2e1e670.jpg",
+      "url": "https://sketchfab.com/models/5b3f91cfb42e42c8880871b9c2e1e670",
+      "enabled": true,
+      "animated": false,
+      "faces": 35996,
+      "vertices": 26131,
+      "published": "2020-03-09T14:58:39.755004",
+      "license": "Standard",
+      "originalIndex": 97,
+      "translations": {
+        "fr": "Catalogue Decathlon en 3D",
+        "ar": "كتالوج Decathlon ثلاثي الأبعاد",
+        "en": "Decathlon — 3D catalogue"
+      },
+      "plvCategory": "displays",
+      "previousCategory": "design",
+      "performance": {
+        "views": 328,
+        "likes": 10,
+        "ageDays": 2460,
+        "viewsPerDay": 0.13333333333333333,
+        "likesPerDay": 0.0040650406504065045,
+        "engagement": 0.03048780487804878,
+        "adjustedEngagement": 0.02725484516139055,
+        "score": 31.948051948051948
+      }
+    },
+    {
+      "id": "c9d76906c15c451d8691d9a1c6c593ff",
+      "title": "Sculpture Elephant - Carlsberg",
+      "category": "interior-design",
+      "collections": [
+        "74e26862904e42e0b13026a7bdae4024"
+      ],
+      "thumbnail": "assets/sketchfab/c9d76906c15c451d8691d9a1c6c593ff.jpg",
+      "url": "https://sketchfab.com/models/c9d76906c15c451d8691d9a1c6c593ff",
+      "enabled": true,
+      "animated": false,
+      "faces": 743756,
+      "vertices": 399361,
+      "published": "2017-06-28T13:30:36.114827",
+      "license": "Sketchfab",
+      "originalIndex": 152,
+      "translations": {
+        "fr": "Sculpture d’éléphant Carlsberg",
+        "ar": "منحوتة فيل Carlsberg",
+        "en": "Carlsberg elephant sculpture"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "design",
+      "performance": {
+        "views": 310,
+        "likes": 11,
+        "ageDays": 3445,
+        "viewsPerDay": 0.0899854862119013,
+        "likesPerDay": 0.003193033381712627,
+        "engagement": 0.035483870967741936,
+        "adjustedEngagement": 0.0308904237294516,
+        "score": 31.493506493506494
+      }
+    },
+    {
+      "id": "8388cc9a39854bc1997d5d4510a3e0f4",
+      "title": "CHALET COLA",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/8388cc9a39854bc1997d5d4510a3e0f4.jpg",
+      "url": "https://sketchfab.com/models/8388cc9a39854bc1997d5d4510a3e0f4",
+      "enabled": true,
+      "animated": false,
+      "faces": 31990,
+      "vertices": 17015,
+      "published": "2017-11-06T16:50:12.014569",
+      "license": "CC Attribution",
+      "originalIndex": 114,
+      "translations": {
+        "fr": "Chalet Cola",
+        "ar": "كشك Cola الخشبي",
+        "en": "Cola wooden kiosk"
+      },
+      "plvCategory": "stands",
+      "previousCategory": "design",
+      "performance": {
+        "views": 196,
+        "likes": 9,
+        "ageDays": 3314,
+        "viewsPerDay": 0.05914302957151479,
+        "likesPerDay": 0.002715751357875679,
+        "engagement": 0.04591836734693878,
+        "adjustedEngagement": 0.03603065449011877,
+        "score": 31.363636363636367
+      }
+    },
+    {
+      "id": "5ac2eecee49948578dacd408555aed81",
+      "title": "Cabanes skoll",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/5ac2eecee49948578dacd408555aed81.jpg",
+      "url": "https://sketchfab.com/models/5ac2eecee49948578dacd408555aed81",
+      "enabled": true,
+      "animated": false,
+      "faces": 123156,
+      "vertices": 61177,
+      "published": "2017-05-24T08:34:29.809744",
+      "license": "Sketchfab",
+      "originalIndex": 154,
+      "translations": {
+        "fr": "Cabanes Skoll",
+        "ar": "أكواخ Skoll",
+        "en": "Skoll cabins"
+      },
+      "plvCategory": "stands",
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 177,
+        "likes": 9,
+        "ageDays": 3480,
+        "viewsPerDay": 0.05086206896551724,
+        "likesPerDay": 0.002586206896551724,
+        "engagement": 0.05084745762711865,
+        "adjustedEngagement": 0.03850207122409803,
+        "score": 31.233766233766236
+      }
+    },
+    {
+      "id": "2c0ab3d4c0c54685bb6046753e6e6856",
+      "title": "Luminaires Skoll",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/2c0ab3d4c0c54685bb6046753e6e6856.jpg",
+      "url": "https://sketchfab.com/models/2c0ab3d4c0c54685bb6046753e6e6856",
+      "enabled": true,
+      "animated": false,
+      "faces": 98306,
+      "vertices": 49545,
+      "published": "2017-09-01T10:43:51.872519",
+      "license": "Sketchfab",
+      "originalIndex": 136,
+      "translations": {
+        "fr": "Luminaires Skoll",
+        "ar": "مصابيح Skoll",
+        "en": "Skoll lighting"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 123,
+        "likes": 9,
+        "ageDays": 3380,
+        "viewsPerDay": 0.0363905325443787,
+        "likesPerDay": 0.0026627218934911242,
+        "engagement": 0.07317073170731707,
+        "adjustedEngagement": 0.04782544273127872,
+        "score": 31.16883116883117
+      }
+    },
+    {
+      "id": "10cfffa2b8ec42ba8079675a6880597c",
+      "title": "wall art decoration mural interior design",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/10cfffa2b8ec42ba8079675a6880597c.jpg",
+      "url": "https://sketchfab.com/models/10cfffa2b8ec42ba8079675a6880597c",
+      "enabled": true,
+      "animated": false,
+      "faces": 441651,
+      "vertices": 334112,
+      "published": "2017-08-24T16:11:16.016825",
+      "license": "Editorial",
+      "originalIndex": 141,
+      "translations": {
+        "fr": "Décoration murale Tourtel",
+        "ar": "ديكور حائط Tourtel",
+        "en": "Tourtel wall décor"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 462,
+        "likes": 13,
+        "ageDays": 3388,
+        "viewsPerDay": 0.13636363636363635,
+        "likesPerDay": 0.0038370720188902006,
+        "engagement": 0.02813852813852814,
+        "adjustedEngagement": 0.02609443724034725,
+        "score": 30.77922077922078
+      }
+    },
+    {
+      "id": "368a46c1fb204a518de44666d386f0c5",
+      "title": "👾👾 LOWPOLY MONSTER ENEMY AMONG US BOSS",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/368a46c1fb204a518de44666d386f0c5.jpg",
+      "url": "https://sketchfab.com/models/368a46c1fb204a518de44666d386f0c5",
+      "enabled": true,
+      "animated": false,
+      "faces": 4892,
+      "vertices": 2435,
+      "published": "2021-07-29T07:59:01.300495",
+      "license": "Standard",
+      "originalIndex": 45,
+      "translations": {
+        "fr": "Boss monstre — Among Us",
+        "ar": "وحش زعيم — Among Us",
+        "en": "👾👾 LOWPOLY MONSTER ENEMY AMONG US BOSS"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 1369,
+        "likes": 16,
+        "ageDays": 1953,
+        "viewsPerDay": 0.7009728622631849,
+        "likesPerDay": 0.00819252432155658,
+        "engagement": 0.01168736303871439,
+        "adjustedEngagement": 0.012025237392154631,
+        "score": 30.71428571428571
+      }
+    },
+    {
+      "id": "13aeb0d2bf78488a9570563f295ce697",
+      "title": "Ardoises -1664 -",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/13aeb0d2bf78488a9570563f295ce697.jpg",
+      "url": "https://sketchfab.com/models/13aeb0d2bf78488a9570563f295ce697",
+      "enabled": true,
+      "animated": false,
+      "faces": 15732,
+      "vertices": 3116,
+      "published": "2017-08-28T10:57:46.051825",
+      "license": "Sketchfab",
+      "originalIndex": 140,
+      "translations": {
+        "fr": "Ardoises 1664 — variante",
+        "ar": "لوحات 1664 — نسخة أخرى",
+        "en": "1664 menu boards — variant"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "design",
+      "performance": {
+        "views": 163,
+        "likes": 8,
+        "ageDays": 3384,
+        "viewsPerDay": 0.048167848699763594,
+        "likesPerDay": 0.002364066193853428,
+        "engagement": 0.049079754601226995,
+        "adjustedEngagement": 0.0367493297683466,
+        "score": 29.805194805194805
+      }
+    },
+    {
+      "id": "5b809b5ad7924cf598151a3fe17051de",
+      "title": "3d canvas art wall painting",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/5b809b5ad7924cf598151a3fe17051de.jpg",
+      "url": "https://sketchfab.com/models/5b809b5ad7924cf598151a3fe17051de",
+      "enabled": true,
+      "animated": false,
+      "faces": 340,
+      "vertices": 240,
+      "published": "2020-03-17T00:00:36.252751",
+      "license": "Standard",
+      "originalIndex": 93,
+      "translations": {
+        "fr": "Tableaux muraux 3D",
+        "ar": "لوحات حائط ثلاثية الأبعاد",
+        "en": "3D wall art panels"
+      },
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 1817,
+        "likes": 16,
+        "ageDays": 2452,
+        "viewsPerDay": 0.7410277324632952,
+        "likesPerDay": 0.0065252854812398045,
+        "engagement": 0.008805723720418272,
+        "adjustedEngagement": 0.009214957605151359,
+        "score": 29.54545454545454
+      }
+    },
+    {
+      "id": "94f289422ec74980ba6e473f5180d7e9",
+      "title": "Stand Société générale 25 m²",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/94f289422ec74980ba6e473f5180d7e9.jpg",
+      "url": "https://sketchfab.com/models/94f289422ec74980ba6e473f5180d7e9",
+      "enabled": true,
+      "animated": false,
+      "faces": 1796710,
+      "vertices": 906550,
+      "published": "2020-05-20T15:11:55.188116",
+      "license": "Standard",
+      "originalIndex": 88,
+      "translations": {
+        "fr": "Stand Société Générale — 25 m²",
+        "ar": "جناح Société Générale — ٢٥ م²",
+        "en": "Société Générale stand — 25 m²"
+      },
+      "plvCategory": "stands",
+      "previousCategory": "design",
+      "performance": {
+        "views": 347,
+        "likes": 9,
+        "ageDays": 2388,
+        "viewsPerDay": 0.14530988274706869,
+        "likesPerDay": 0.0037688442211055275,
+        "engagement": 0.025936599423631124,
+        "adjustedEngagement": 0.023859225344687148,
+        "score": 29.415584415584416
+      }
+    },
+    {
+      "id": "0f34201e4d3c4110aa28d551119f4774",
+      "title": "Elephant 🐘 statue animal Sculpture",
+      "category": "others",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/0f34201e4d3c4110aa28d551119f4774.jpg",
+      "url": "https://sketchfab.com/models/0f34201e4d3c4110aa28d551119f4774",
+      "enabled": true,
+      "animated": false,
+      "faces": 614144,
+      "vertices": 308362,
+      "published": "2017-08-02T17:19:58.822645",
+      "license": "Standard",
+      "originalIndex": 145,
+      "translations": {
+        "fr": "Éléphant — sculpture animalière",
+        "ar": "فيل — منحوتة حيوانية",
+        "en": "Elephant animal sculpture"
+      },
+      "previousCategory": "design",
+      "performance": {
+        "views": 2464,
+        "likes": 18,
+        "ageDays": 3410,
+        "viewsPerDay": 0.7225806451612903,
+        "likesPerDay": 0.005278592375366569,
+        "engagement": 0.007305194805194805,
+        "adjustedEngagement": 0.0076696855417609806,
+        "score": 27.857142857142858
+      }
+    },
+    {
+      "id": "b2458dc73cdd402ab6ef0d6c74eb1326",
+      "title": "Nouveautés Grimbergen 2017/2018 DNS2017",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/b2458dc73cdd402ab6ef0d6c74eb1326.jpg",
+      "url": "https://sketchfab.com/models/b2458dc73cdd402ab6ef0d6c74eb1326",
+      "enabled": true,
+      "animated": true,
+      "faces": 795470,
+      "vertices": 405769,
+      "published": "2017-12-11T14:43:07.544009",
+      "license": "Sketchfab",
+      "originalIndex": 107,
+      "translations": {
+        "fr": "Grimbergen — nouveautés 2017/2018",
+        "ar": "Grimbergen — مجموعة ٢٠١٧/٢٠١٨",
+        "en": "Grimbergen — 2017/2018 collection"
+      },
+      "plvCategory": "displays",
+      "previousCategory": "design",
+      "performance": {
+        "views": 166,
+        "likes": 7,
+        "ageDays": 3279,
+        "viewsPerDay": 0.05062519060689234,
+        "likesPerDay": 0.0021347971942665446,
+        "engagement": 0.04216867469879518,
+        "adjustedEngagement": 0.03257546514689908,
+        "score": 27.857142857142858
+      }
+    },
+    {
+      "id": "1883273bf37f48218e7f5c1d8f6609ea",
+      "title": "Grimoire carlsberg",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/1883273bf37f48218e7f5c1d8f6609ea.jpg",
+      "url": "https://sketchfab.com/models/1883273bf37f48218e7f5c1d8f6609ea",
+      "enabled": true,
+      "animated": false,
+      "faces": 12508,
+      "vertices": 6525,
+      "published": "2017-11-15T14:26:53.282135",
+      "license": "CC Attribution",
+      "originalIndex": 111,
+      "translations": {
+        "fr": "Carlsberg — coffret grimoire",
+        "ar": "Carlsberg — علبة على شكل كتاب",
+        "en": "Carlsberg — book-shaped gift box"
+      },
+      "plvCategory": "packaging",
+      "previousCategory": "design",
+      "performance": {
+        "views": 244,
+        "likes": 8,
+        "ageDays": 3305,
+        "viewsPerDay": 0.07382753403933434,
+        "likesPerDay": 0.002420574886535552,
+        "engagement": 0.03278688524590164,
+        "adjustedEngagement": 0.028096144561264986,
+        "score": 27.272727272727277
+      }
+    },
+    {
+      "id": "67c386c8384742a490e079e02400469f",
+      "title": "Animal skull stylized asset prop game",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/67c386c8384742a490e079e02400469f.jpg",
+      "url": "https://sketchfab.com/models/67c386c8384742a490e079e02400469f",
+      "enabled": true,
+      "animated": false,
+      "faces": 45680,
+      "vertices": 23424,
+      "published": "2021-01-14T10:28:28.279175",
+      "license": "Standard",
+      "originalIndex": 51,
+      "translations": {
+        "fr": "Crâne animal — accessoire de jeu",
+        "ar": "جمجمة حيوان — عنصر لعبة",
+        "en": "Animal skull stylized asset prop game"
+      },
+      "previousCategory": "props",
+      "performance": {
+        "views": 381,
+        "likes": 8,
+        "ageDays": 2149,
+        "viewsPerDay": 0.17729176361098184,
+        "likesPerDay": 0.0037226617031177293,
+        "engagement": 0.02099737532808399,
+        "adjustedEngagement": 0.020093708376455625,
+        "score": 26.948051948051948
+      }
+    },
+    {
+      "id": "cb30045e19c84d96927caa5bc09768e5",
+      "title": "Luminaire hayon",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/cb30045e19c84d96927caa5bc09768e5.jpg",
+      "url": "https://sketchfab.com/models/cb30045e19c84d96927caa5bc09768e5",
+      "enabled": true,
+      "animated": false,
+      "faces": 9172,
+      "vertices": 4704,
+      "published": "2017-10-24T12:01:27.485243",
+      "license": "Sketchfab",
+      "originalIndex": 119,
+      "translations": {
+        "fr": "Luminaire Hayon",
+        "ar": "مصباح Hayon",
+        "en": "Hayon pendant light"
+      },
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 122,
+        "likes": 5,
+        "ageDays": 3327,
+        "viewsPerDay": 0.03666967237751728,
+        "likesPerDay": 0.0015028554253080854,
+        "engagement": 0.040983606557377046,
+        "adjustedEngagement": 0.030022854635473672,
+        "score": 24.61038961038961
+      }
+    },
+    {
+      "id": "fbb1c884dd674d5b9fb5a11381146171",
+      "title": "Mur carlsberg 10",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/fbb1c884dd674d5b9fb5a11381146171.jpg",
+      "url": "https://sketchfab.com/models/fbb1c884dd674d5b9fb5a11381146171",
+      "enabled": true,
+      "animated": false,
+      "faces": 160150,
+      "vertices": 160164,
+      "published": "2017-10-03T15:05:57.649115",
+      "license": "CC Attribution",
+      "originalIndex": 124,
+      "translations": {
+        "fr": "Carlsberg — mur sculpté 10",
+        "ar": "Carlsberg — جدار منحوت ١٠",
+        "en": "Carlsberg — sculpted wall 10"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "design",
+      "performance": {
+        "views": 125,
+        "likes": 5,
+        "ageDays": 3348,
+        "viewsPerDay": 0.03733572281959379,
+        "likesPerDay": 0.0014934289127837516,
+        "engagement": 0.04,
+        "adjustedEngagement": 0.02962254990700069,
+        "score": 24.220779220779225
+      }
+    },
+    {
+      "id": "83297332096045a4b5eb3dd5511320c8",
+      "title": "Exhibit_AnheuserBusch",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/83297332096045a4b5eb3dd5511320c8.jpg",
+      "url": "https://sketchfab.com/models/83297332096045a4b5eb3dd5511320c8",
+      "enabled": true,
+      "animated": false,
+      "faces": 368080,
+      "vertices": 185180,
+      "published": "2020-03-13T14:16:55.581000",
+      "license": "CC Attribution",
+      "originalIndex": 96,
+      "translations": {
+        "fr": "Stand Anheuser-Busch",
+        "ar": "جناح Anheuser-Busch",
+        "en": "Anheuser-Busch exhibition stand"
+      },
+      "plvCategory": "stands",
+      "previousCategory": "design",
+      "performance": {
+        "views": 169,
+        "likes": 5,
+        "ageDays": 2456,
+        "viewsPerDay": 0.06881107491856678,
+        "likesPerDay": 0.002035830618892508,
+        "engagement": 0.029585798816568046,
+        "adjustedEngagement": 0.0247772257586437,
+        "score": 23.376623376623375
+      }
+    },
+    {
+      "id": "9730dafcfa3e482b9204db7980a6b7d7",
+      "title": "Luminaire design light decoration furniture",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/9730dafcfa3e482b9204db7980a6b7d7.jpg",
+      "url": "https://sketchfab.com/models/9730dafcfa3e482b9204db7980a6b7d7",
+      "enabled": true,
+      "animated": false,
+      "faces": 660882,
+      "vertices": 333557,
+      "published": "2017-11-07T15:19:27.333206",
+      "license": "Sketchfab",
+      "originalIndex": 113,
+      "translations": {
+        "fr": "Luminaire suspendu en bois",
+        "ar": "مصباح خشبي معلق",
+        "en": "Wooden pendant light"
+      },
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 302,
+        "likes": 7,
+        "ageDays": 3313,
+        "viewsPerDay": 0.09115605191669182,
+        "likesPerDay": 0.002112888620585572,
+        "engagement": 0.023178807947019868,
+        "adjustedEngagement": 0.021554909773818794,
+        "score": 22.467532467532468
+      }
+    },
+    {
+      "id": "ad86eafa811341e2bea674318f23ab75",
+      "title": "PLV mural- tourtel twist",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/ad86eafa811341e2bea674318f23ab75.jpg",
+      "url": "https://sketchfab.com/models/ad86eafa811341e2bea674318f23ab75",
+      "enabled": true,
+      "animated": false,
+      "faces": 143409,
+      "vertices": 201019,
+      "published": "2017-09-12T12:18:51.578466",
+      "license": "Sketchfab",
+      "originalIndex": 132,
+      "translations": {
+        "fr": "PLV murale Tourtel Twist",
+        "ar": "وحدة عرض حائط Tourtel Twist",
+        "en": "Tourtel Twist — wall display"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "design",
+      "performance": {
+        "views": 76,
+        "likes": 4,
+        "ageDays": 3369,
+        "viewsPerDay": 0.022558622736717125,
+        "likesPerDay": 0.0011872959335114278,
+        "engagement": 0.05263157894736842,
+        "adjustedEngagement": 0.032187918915199745,
+        "score": 22.207792207792206
+      }
+    },
+    {
+      "id": "7c54c8f0e0d74af8b0893570b95988ed",
+      "title": "présentoir - Chupa Chups Donuts -",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/7c54c8f0e0d74af8b0893570b95988ed.jpg",
+      "url": "https://sketchfab.com/models/7c54c8f0e0d74af8b0893570b95988ed",
+      "enabled": true,
+      "animated": true,
+      "faces": 1030243,
+      "vertices": 519272,
+      "published": "2017-11-20T13:17:57.417754",
+      "license": "Editorial",
+      "originalIndex": 110,
+      "translations": {
+        "fr": "Chupa Chups — présentoir rose",
+        "ar": "Chupa Chups — حامل عرض وردي",
+        "en": "Chupa Chups — pink donut display"
+      },
+      "plvCategory": "displays",
+      "previousCategory": "design",
+      "performance": {
+        "views": 1473,
+        "likes": 11,
+        "ageDays": 3300,
+        "viewsPerDay": 0.44636363636363635,
+        "likesPerDay": 0.0033333333333333335,
+        "engagement": 0.00746775288526816,
+        "adjustedEngagement": 0.00805154083221561,
+        "score": 21.883116883116884
+      }
+    },
+    {
+      "id": "d8c13b9f2d914d678a01166f8638e223",
+      "title": "glorifier beer bar product design presentation",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/d8c13b9f2d914d678a01166f8638e223.jpg",
+      "url": "https://sketchfab.com/models/d8c13b9f2d914d678a01166f8638e223",
+      "enabled": true,
+      "animated": true,
+      "faces": 129904,
+      "vertices": 87627,
+      "published": "2017-10-17T13:59:10.077281",
+      "license": "Standard",
+      "originalIndex": 121,
+      "translations": {
+        "fr": "Présentoir de bière Skoll",
+        "ar": "حامل عرض مشروبات Skoll",
+        "en": "Skoll beer display"
+      },
+      "plvCategory": "displays",
+      "previousCategory": "design",
+      "performance": {
+        "views": 845,
+        "likes": 10,
+        "ageDays": 3334,
+        "viewsPerDay": 0.2534493101379724,
+        "likesPerDay": 0.002999400119976005,
+        "engagement": 0.011834319526627219,
+        "adjustedEngagement": 0.012343993364100693,
+        "score": 20.77922077922078
+      }
+    },
+    {
+      "id": "58a23bd87ab44b06a3dcb706b7931ab0",
+      "title": "Lion cub animation lowpoly animal simba",
+      "category": "game-assets",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/58a23bd87ab44b06a3dcb706b7931ab0.jpg",
+      "url": "https://sketchfab.com/models/58a23bd87ab44b06a3dcb706b7931ab0",
+      "enabled": true,
+      "animated": true,
+      "faces": 12164,
+      "vertices": 6085,
+      "published": "2021-01-14T09:54:44.563187",
+      "license": "Editorial",
+      "originalIndex": 52,
+      "translations": {
+        "fr": "Lionceau Simba animé",
+        "ar": "شبل سيمبا متحرك",
+        "en": "Lion cub animation lowpoly animal simba"
+      },
+      "previousCategory": "characters",
+      "performance": {
+        "views": 1054,
+        "likes": 4,
+        "ageDays": 2149,
+        "viewsPerDay": 0.4904606793857608,
+        "likesPerDay": 0.0018613308515588647,
+        "engagement": 0.003795066413662239,
+        "adjustedEngagement": 0.004909076021728904,
+        "score": 18.636363636363633
+      }
+    },
+    {
+      "id": "1da8fbd6fce44c39801354dfbb2f6d8e",
+      "title": "BATACLAN 2",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/1da8fbd6fce44c39801354dfbb2f6d8e.jpg",
+      "url": "https://sketchfab.com/models/1da8fbd6fce44c39801354dfbb2f6d8e",
+      "enabled": true,
+      "animated": false,
+      "faces": 630110,
+      "vertices": 336597,
+      "published": "2017-10-17T07:43:47.430546",
+      "license": "Sketchfab",
+      "originalIndex": 122,
+      "translations": {
+        "fr": "Bataclan — décor mural 2",
+        "ar": "Bataclan — ديكور حائط ٢",
+        "en": "Bataclan — wall décor 2"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "design",
+      "performance": {
+        "views": 174,
+        "likes": 4,
+        "ageDays": 3334,
+        "viewsPerDay": 0.052189562087582485,
+        "likesPerDay": 0.0011997600479904018,
+        "engagement": 0.022988505747126436,
+        "adjustedEngagement": 0.02067545156596772,
+        "score": 18.506493506493506
+      }
+    },
+    {
+      "id": "ac44a1fda1734d3a8e56d918a87e2257",
+      "title": "Meubles Tourtel",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/ac44a1fda1734d3a8e56d918a87e2257.jpg",
+      "url": "https://sketchfab.com/models/ac44a1fda1734d3a8e56d918a87e2257",
+      "enabled": true,
+      "animated": true,
+      "faces": 31510,
+      "vertices": 12004,
+      "published": "2017-09-25T14:20:30.312422",
+      "license": "Sketchfab",
+      "originalIndex": 127,
+      "translations": {
+        "fr": "Mobilier Tourtel",
+        "ar": "أثاث Tourtel",
+        "en": "Tourtel furniture"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 108,
+        "likes": 3,
+        "ageDays": 3356,
+        "viewsPerDay": 0.03218116805721097,
+        "likesPerDay": 0.0008939213349225268,
+        "engagement": 0.027777777777777776,
+        "adjustedEngagement": 0.022428239082092093,
+        "score": 17.467532467532468
+      }
+    },
+    {
+      "id": "b2619fb0174f4f0eb8f7f775f8df8b73",
+      "title": "Ardoises -1664-",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/b2619fb0174f4f0eb8f7f775f8df8b73.jpg",
+      "url": "https://sketchfab.com/models/b2619fb0174f4f0eb8f7f775f8df8b73",
+      "enabled": true,
+      "animated": false,
+      "faces": 8523,
+      "vertices": 5624,
+      "published": "2017-09-15T11:03:54.304370",
+      "license": "Sketchfab",
+      "originalIndex": 130,
+      "translations": {
+        "fr": "Ardoises de bar 1664",
+        "ar": "لوحات قوائم بار 1664",
+        "en": "1664 bar menu boards"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "design",
+      "performance": {
+        "views": 104,
+        "likes": 3,
+        "ageDays": 3366,
+        "viewsPerDay": 0.030897207367795602,
+        "likesPerDay": 0.00089126559714795,
+        "engagement": 0.028846153846153848,
+        "adjustedEngagement": 0.022868008475858605,
+        "score": 17.20779220779221
+      }
+    },
+    {
+      "id": "3371fce6c29d414996f09468ce1a7009",
+      "title": "Paravents -Tourtel twist-",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/3371fce6c29d414996f09468ce1a7009.jpg",
+      "url": "https://sketchfab.com/models/3371fce6c29d414996f09468ce1a7009",
+      "enabled": true,
+      "animated": false,
+      "faces": 380786,
+      "vertices": 380053,
+      "published": "2017-08-30T11:16:09.898438",
+      "license": "Sketchfab",
+      "originalIndex": 137,
+      "translations": {
+        "fr": "Paravents Tourtel Twist",
+        "ar": "فواصل Tourtel Twist",
+        "en": "Tourtel Twist — room dividers"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 99,
+        "likes": 3,
+        "ageDays": 3382,
+        "viewsPerDay": 0.029272619751626257,
+        "likesPerDay": 0.0008870490833826139,
+        "engagement": 0.030303030303030304,
+        "adjustedEngagement": 0.023442581553141485,
+        "score": 16.68831168831169
+      }
+    },
+    {
+      "id": "7ac7ee0b4f874e598e9fe2552d9008d1",
+      "title": "Néon -1664-",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/7ac7ee0b4f874e598e9fe2552d9008d1.jpg",
+      "url": "https://sketchfab.com/models/7ac7ee0b4f874e598e9fe2552d9008d1",
+      "enabled": true,
+      "animated": false,
+      "faces": 123676,
+      "vertices": 123096,
+      "published": "2017-07-27T08:06:30.353875",
+      "license": "Sketchfab",
+      "originalIndex": 149,
+      "translations": {
+        "fr": "Néon 1664",
+        "ar": "إضاءة نيون 1664",
+        "en": "1664 neon sign"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "design",
+      "performance": {
+        "views": 101,
+        "likes": 3,
+        "ageDays": 3416,
+        "viewsPerDay": 0.02956674473067916,
+        "likesPerDay": 0.0008782201405152225,
+        "engagement": 0.0297029702970297,
+        "adjustedEngagement": 0.023209322035199778,
+        "score": 16.428571428571427
+      }
+    },
+    {
+      "id": "60b8435aac4249169272877460aa7a3a",
+      "title": "MIROIR BOIS/METAL",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/60b8435aac4249169272877460aa7a3a.jpg",
+      "url": "https://sketchfab.com/models/60b8435aac4249169272877460aa7a3a",
+      "enabled": true,
+      "animated": false,
+      "faces": 20800,
+      "vertices": 10446,
+      "published": "2017-10-24T13:05:11.749644",
+      "license": "Sketchfab",
+      "originalIndex": 118,
+      "translations": {
+        "fr": "Miroir en bois et métal",
+        "ar": "مرآة من الخشب والمعدن",
+        "en": "Wood and metal mirror"
+      },
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 75,
+        "likes": 2,
+        "ageDays": 3327,
+        "viewsPerDay": 0.02254283137962128,
+        "likesPerDay": 0.0006011421701232341,
+        "engagement": 0.02666666666666667,
+        "adjustedEngagement": 0.02094327845185803,
+        "score": 13.116883116883116
+      }
+    },
+    {
+      "id": "9ba1a1b19dcd42369149ba4534f70d81",
+      "title": "Ardoises Big Concepts",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/9ba1a1b19dcd42369149ba4534f70d81.jpg",
+      "url": "https://sketchfab.com/models/9ba1a1b19dcd42369149ba4534f70d81",
+      "enabled": true,
+      "animated": false,
+      "faces": 8377,
+      "vertices": 5540,
+      "published": "2017-09-18T08:40:04.725444",
+      "license": "Sketchfab",
+      "originalIndex": 129,
+      "translations": {
+        "fr": "Ardoises de bar — Big Concepts",
+        "ar": "لوحات قوائم بار — Big Concepts",
+        "en": "Big Concepts — bar menu boards"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "design",
+      "performance": {
+        "views": 81,
+        "likes": 2,
+        "ageDays": 3363,
+        "viewsPerDay": 0.02408563782337199,
+        "likesPerDay": 0.0005947071067499256,
+        "engagement": 0.024691358024691357,
+        "adjustedEngagement": 0.020249026127487045,
+        "score": 12.532467532467532
+      }
+    },
+    {
+      "id": "6afc893b50ba4d618823941e3ca195be",
+      "title": "Mur carlsberg 3.0",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/6afc893b50ba4d618823941e3ca195be.jpg",
+      "url": "https://sketchfab.com/models/6afc893b50ba4d618823941e3ca195be",
+      "enabled": true,
+      "animated": false,
+      "faces": 167727,
+      "vertices": 112936,
+      "published": "2017-09-25T08:14:56.853692",
+      "license": "Sketchfab",
+      "originalIndex": 128,
+      "translations": {
+        "fr": "Carlsberg — mur sculpté 3.0",
+        "ar": "Carlsberg — جدار منحوت ٣٫٠",
+        "en": "Carlsberg — sculpted wall 3.0"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "design",
+      "performance": {
+        "views": 95,
+        "likes": 2,
+        "ageDays": 3356,
+        "viewsPerDay": 0.028307508939213348,
+        "likesPerDay": 0.0005959475566150178,
+        "engagement": 0.021052631578947368,
+        "adjustedEngagement": 0.018795249892693103,
+        "score": 12.4025974025974
+      }
+    },
+    {
+      "id": "b5ace1d2dde64ea28cfa926a480e6f90",
+      "title": "Meuble connecté Kro",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/b5ace1d2dde64ea28cfa926a480e6f90.jpg",
+      "url": "https://sketchfab.com/models/b5ace1d2dde64ea28cfa926a480e6f90",
+      "enabled": true,
+      "animated": false,
+      "faces": 400091,
+      "vertices": 90475,
+      "published": "2017-06-30T10:36:58.115855",
+      "license": "Sketchfab",
+      "originalIndex": 151,
+      "translations": {
+        "fr": "Meuble connecté Kronenbourg",
+        "ar": "أثاث Kronenbourg المتصل",
+        "en": "Kronenbourg connected furniture"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 144,
+        "likes": 2,
+        "ageDays": 3443,
+        "viewsPerDay": 0.04182399070577984,
+        "likesPerDay": 0.0005808887598024978,
+        "engagement": 0.013888888888888888,
+        "adjustedEngagement": 0.015020793971619489,
+        "score": 10.51948051948052
+      }
+    },
+    {
+      "id": "073753bb9d23479d81a68919fee003f3",
+      "title": "Sports Carbon - Support rotatif vélo",
+      "category": "others",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/073753bb9d23479d81a68919fee003f3.jpg",
+      "url": "https://sketchfab.com/models/073753bb9d23479d81a68919fee003f3",
+      "enabled": true,
+      "animated": true,
+      "faces": 90167,
+      "vertices": 47614,
+      "published": "2021-05-28T18:56:12.777488",
+      "license": "Sketchfab",
+      "originalIndex": 48,
+      "translations": {
+        "fr": "Sports Carbon — support de vélo rotatif",
+        "ar": "Sports Carbon — حامل دراجة دوار",
+        "en": "Sports Carbon — rotating bicycle display"
+      },
+      "previousCategory": "design",
+      "performance": {
+        "views": 144,
+        "likes": 1,
+        "ageDays": 2015,
+        "viewsPerDay": 0.07146401985111663,
+        "likesPerDay": 0.0004962779156327543,
+        "engagement": 0.006944444444444444,
+        "adjustedEngagement": 0.010922433315881785,
+        "score": 8.636363636363637
+      }
+    },
+    {
+      "id": "f934851aeb924c2d9c6cbe8cbc4e46e6",
+      "title": "Stand Société générale 9 m²",
+      "category": "interior-design",
+      "collections": [
+        "74e26862904e42e0b13026a7bdae4024"
+      ],
+      "thumbnail": "assets/sketchfab/f934851aeb924c2d9c6cbe8cbc4e46e6.jpg",
+      "url": "https://sketchfab.com/models/f934851aeb924c2d9c6cbe8cbc4e46e6",
+      "enabled": true,
+      "animated": false,
+      "faces": 1184300,
+      "vertices": 599192,
+      "published": "2020-05-20T15:34:43.665803",
+      "license": "Standard",
+      "originalIndex": 87,
+      "translations": {
+        "fr": "Stand Société Générale — 9 m²",
+        "ar": "جناح Société Générale — ٩ م²",
+        "en": "Société Générale stand — 9 m²"
+      },
+      "plvCategory": "stands",
+      "previousCategory": "design",
+      "performance": {
+        "views": 203,
+        "likes": 1,
+        "ageDays": 2388,
+        "viewsPerDay": 0.08500837520938023,
+        "likesPerDay": 0.0004187604690117253,
+        "engagement": 0.0049261083743842365,
+        "adjustedEngagement": 0.008795622868234836,
+        "score": 8.571428571428571
+      }
+    },
+    {
+      "id": "8abc334e1e89436bb6a96d62cc8a87d0",
+      "title": "caisses murales 1664",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/8abc334e1e89436bb6a96d62cc8a87d0.jpg",
+      "url": "https://sketchfab.com/models/8abc334e1e89436bb6a96d62cc8a87d0",
+      "enabled": true,
+      "animated": false,
+      "faces": 21688,
+      "vertices": 11406,
+      "published": "2017-10-03T13:54:54.469523",
+      "license": "Sketchfab",
+      "originalIndex": 125,
+      "translations": {
+        "fr": "Caisses murales 1664",
+        "ar": "صناديق حائط 1664",
+        "en": "1664 wall crates"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "design",
+      "performance": {
+        "views": 55,
+        "likes": 1,
+        "ageDays": 3348,
+        "viewsPerDay": 0.016427718040621268,
+        "likesPerDay": 0.0002986857825567503,
+        "engagement": 0.01818181818181818,
+        "adjustedEngagement": 0.01719402405854939,
+        "score": 7.142857142857144
+      }
+    },
+    {
+      "id": "3b42f29855334cb78917b7951b41e551",
+      "title": "crédit mutuel",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/3b42f29855334cb78917b7951b41e551.jpg",
+      "url": "https://sketchfab.com/models/3b42f29855334cb78917b7951b41e551",
+      "enabled": true,
+      "animated": false,
+      "faces": 32820,
+      "vertices": 16865,
+      "published": "2017-10-30T16:59:27.379437",
+      "license": "Sketchfab",
+      "originalIndex": 117,
+      "translations": {
+        "fr": "Crédit Mutuel — présentoir",
+        "ar": "Crédit Mutuel — وحدة عرض",
+        "en": "Crédit Mutuel — display"
+      },
+      "plvCategory": "displays",
+      "previousCategory": "design",
+      "performance": {
+        "views": 77,
+        "likes": 1,
+        "ageDays": 3321,
+        "viewsPerDay": 0.02318578741342969,
+        "likesPerDay": 0.00030111412225233364,
+        "engagement": 0.012987012987012988,
+        "adjustedEngagement": 0.015056913723588448,
+        "score": 6.8181818181818175
+      }
+    },
+    {
+      "id": "8755dd6cbc7a4eec96b6f2c433bd7277",
+      "title": "Tour FL",
+      "category": "others",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/8755dd6cbc7a4eec96b6f2c433bd7277.jpg",
+      "url": "https://sketchfab.com/models/8755dd6cbc7a4eec96b6f2c433bd7277",
+      "enabled": true,
+      "animated": true,
+      "faces": 166756,
+      "vertices": 84047,
+      "published": "2017-10-31T12:06:58.559671",
+      "license": "Sketchfab",
+      "originalIndex": 116,
+      "translations": {
+        "fr": "Tour FL",
+        "ar": "برج FL",
+        "en": "FL tower"
+      },
+      "previousCategory": "design",
+      "performance": {
+        "views": 73,
+        "likes": 1,
+        "ageDays": 3320,
+        "viewsPerDay": 0.021987951807228914,
+        "likesPerDay": 0.00030120481927710846,
+        "engagement": 0.0136986301369863,
+        "adjustedEngagement": 0.015405050457081824,
+        "score": 6.688311688311687
+      }
+    },
+    {
+      "id": "497bc50321eb46af99e3113cd42cd6a4",
+      "title": "Mur bataclan 1664",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/497bc50321eb46af99e3113cd42cd6a4.jpg",
+      "url": "https://sketchfab.com/models/497bc50321eb46af99e3113cd42cd6a4",
+      "enabled": true,
+      "animated": false,
+      "faces": 711874,
+      "vertices": 373902,
+      "published": "2017-10-03T12:17:10.464780",
+      "license": "Sketchfab",
+      "originalIndex": 126,
+      "translations": {
+        "fr": "Mur Bataclan 1664",
+        "ar": "حائط Bataclan 1664",
+        "en": "Bataclan 1664 wall display"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "design",
+      "performance": {
+        "views": 102,
+        "likes": 1,
+        "ageDays": 3348,
+        "viewsPerDay": 0.03046594982078853,
+        "likesPerDay": 0.0002986857825567503,
+        "engagement": 0.00980392156862745,
+        "adjustedEngagement": 0.013193434302352255,
+        "score": 5.779220779220779
+      }
+    },
+    {
+      "id": "b61b36c98c984a95b50efa3ecc839cc4",
+      "title": "Luminaires design - 1664-",
+      "category": "interior-design",
+      "collections": [],
+      "thumbnail": "assets/sketchfab/b61b36c98c984a95b50efa3ecc839cc4.jpg",
+      "url": "https://sketchfab.com/models/b61b36c98c984a95b50efa3ecc839cc4",
+      "enabled": true,
+      "animated": false,
+      "faces": 144024,
+      "vertices": 76493,
+      "published": "2017-09-14T10:35:42.292735",
+      "license": "Sketchfab",
+      "originalIndex": 131,
+      "translations": {
+        "fr": "Luminaires 1664",
+        "ar": "مصابيح 1664",
+        "en": "1664 lighting"
+      },
+      "plvCategory": "bar",
+      "previousCategory": "interiors",
+      "performance": {
+        "views": 91,
+        "likes": 1,
+        "ageDays": 3367,
+        "viewsPerDay": 0.02702702702702703,
+        "likesPerDay": 0.000297000297000297,
+        "engagement": 0.01098901098901099,
+        "adjustedEngagement": 0.013953265597252122,
+        "score": 5.0649350649350655
+      }
+    }
+  ],
+  "plvCategories": [
+    {
+      "id": "stands",
+      "translations": {
+        "en": "Stands & pop-ups",
+        "fr": "Stands et installations",
+        "ar": "أجنحة ومنشآت"
+      }
+    },
+    {
+      "id": "displays",
+      "translations": {
+        "en": "Retail displays",
+        "fr": "Présentoirs commerciaux",
+        "ar": "وحدات عرض تجارية"
+      }
+    },
+    {
+      "id": "bar",
+      "translations": {
+        "en": "Bar décor & furniture",
+        "fr": "Décoration et mobilier de bar",
+        "ar": "ديكور وأثاث البارات"
+      }
+    },
+    {
+      "id": "packaging",
+      "translations": {
+        "en": "Packaging & gift boxes",
+        "fr": "Packaging et coffrets",
+        "ar": "عبوات وعلب هدايا"
+      }
+    }
+  ],
+  "ranking": {
+    "asOf": "2026-12-03",
+    "minimumDays": 30,
+    "priorViews": 100,
+    "globalLikeRate": 0.016650737290751554,
+    "weights": {
+      "likesPerDay": 0.5,
+      "viewsPerDay": 0.3,
+      "adjustedEngagement": 0.2
+    },
+    "method": "Weighted empirical percentiles across all own models: 50% lifetime likes/day, 30% lifetime views/day, 20% smoothed likes/views. Daily rates use at least 30 days; engagement uses a 100-view prior at the portfolio-wide rate. These are lifetime averages, not measured recent growth."
+  }
+}

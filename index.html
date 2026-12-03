@@ -8373,6 +8373,7 @@ body {
 }
 </style>
 
+<link rel="stylesheet" href="./assets-library.css">
 </head>
 <body class="site-is-loading">
 
@@ -8579,31 +8580,10 @@ body {
       <div class="artworks-filter-wrap">
         <span class="artworks-filter-label">Filter</span>
         <button class="artworks-filter-button" id="artworksFilterButton" type="button" aria-haspopup="true" aria-expanded="false">
-          <span>Interactive websites</span>
+          <span>Websites</span>
           <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M4 6l4 4 4-4"/></svg>
         </button>
-        <div class="artworks-filter-menu" id="artworksFilterMenu" role="menu" aria-label="Artwork category filters">
-          <button class="is-active" data-artwork-filter="interactive-website" role="menuitem" type="button">
-            <span class="check">✓</span>
-            <span>Interactive websites</span>
-          </button>
-          <button data-artwork-filter="games-apps" role="menuitem" type="button">
-            <span class="check"></span>
-            <span>Games/Apps</span>
-          </button>
-          <button data-artwork-filter="events-plv-design" role="menuitem" type="button">
-            <span class="check"></span>
-            <span>Events / PLV design</span>
-          </button>
-          <button class="is-disabled" data-artwork-filter="product-design" disabled role="menuitem" type="button">
-            <span class="check"></span>
-            <span>Product design</span>
-          </button>
-          <button class="is-disabled" disabled role="menuitem" type="button">
-            <span class="check"></span>
-            <span>3D assets</span>
-          </button>
-        </div>
+        <div class="artworks-filter-menu" id="artworksFilterMenu" role="menu" aria-label="Artwork categories"><button data-artwork-filter="interactive-website" role="menuitem" type="button"><span class="check"></span><span>Websites</span></button><button data-artwork-filter="interior-design" role="menuitem" type="button"><span class="check"></span><span>Interior design</span></button><button data-artwork-filter="others" role="menuitem" type="button"><span class="check"></span><span>Others</span></button><button data-artwork-filter="game-assets" role="menuitem" type="button"><span class="check"></span><span>Game assets</span></button></div>
       </div>
 
       <div class="artworks-grid" aria-label="Interactive website artworks">
@@ -8684,30 +8664,21 @@ body {
           <div class="artwork-card__caption"><span class="artwork-card__index">06</span><div class="artwork-card__meta"><h3>Warlands</h3><p>Competitive fantasy arena.</p></div><div class="artwork-card__actions" aria-label="Play links"><a class="artwork-card__action artwork-card__action--web" href="https://warlands.io/en" target="_blank" rel="noopener noreferrer" aria-label="Open Warlands website" title="Warlands website"><span class="platform-text">WEB</span></a></div></div>
         </article>
 
-        <article class="artwork-sketchfab-panel" data-artwork-category="events-plv-design" hidden aria-label="Events / PLV design 3D collection">
-          <div class="artwork-sketchfab-panel__inner">
-            <iframe
-              class="artwork-sketchfab-panel__iframe"
-              width="1920"
-              height="1080"
-              src="https://sketchfab.com/playlists/embed?collection=74e26862904e42e0b13026a7bdae4024&autostart=1"
-              title="events"
-              frameborder="0"
-              allowfullscreen
-              mozallowfullscreen="true"
-              webkitallowfullscreen="true"
-              allow="autoplay; fullscreen; xr-spatial-tracking"
-              xr-spatial-tracking
-              execution-while-out-of-viewport
-              execution-while-not-rendered
-              web-share
-            ></iframe>
+
+
+        <article class="asset-library" id="assetLibrary" hidden aria-label="3D assets">
+          <aside class="asset-library__sidebar">
+            <div class="asset-library__heading">
+              <h3>3D assets</h3>
+            </div>
+            <div class="asset-library__list" data-asset-list></div>
+          </aside>
+          <div class="asset-library__main">
+            <div class="asset-library__toolbar">
+              <div><h4 class="asset-library__title" data-asset-title></h4><p class="asset-library__meta" data-asset-description></p></div>
+            </div>
+            <div class="asset-library__stage" data-asset-stage><p class="asset-library__status" hidden></p></div>
           </div>
-          <p class="artwork-sketchfab-panel__credit">
-            <a href="https://sketchfab.com/haykel1993/collections/events-74e26862904e42e0b13026a7bdae4024" target="_blank" rel="nofollow noopener noreferrer">events</a>
-            by <a href="https://sketchfab.com/haykel1993" target="_blank" rel="nofollow noopener noreferrer">haykel-shaba</a>
-            on <a href="https://sketchfab.com?utm_source=website&utm_medium=embed&utm_campaign=share-popup" target="_blank" rel="nofollow noopener noreferrer">Sketchfab</a>
-          </p>
         </article>
       </div>
     </div>
@@ -32468,284 +32439,7 @@ main.hero h1 {
 </style>
 
 
-<script id="haykel-games-apps-artworks-update-runtime">
-(function(){
-  if (window.__haykelGamesAppsArtworksUpdate) return;
-  window.__haykelGamesAppsArtworksUpdate = true;
 
-  const labels = {
-    'interactive-website': 'Interactive websites',
-    'games-apps': 'Games/Apps',
-    'events-plv-design': 'Events / PLV design',
-    'product-design': 'Product design'
-  };
-
-  const routeByCategory = {
-    'interactive-website': '#/interactive/websites',
-    'games-apps': '#/games/apps',
-    'events-plv-design': '#/event/plv-design'
-  };
-
-  const aliases = {
-    'interactive': 'interactive-website',
-    'interactive-website': 'interactive-website',
-    'interactive-websites': 'interactive-website',
-    'website': 'interactive-website',
-    'websites': 'interactive-website',
-    'web': 'interactive-website',
-
-    'games': 'games-apps',
-    'game': 'games-apps',
-    'apps': 'games-apps',
-    'app': 'games-apps',
-    'game-apps': 'games-apps',
-    'games-apps': 'games-apps',
-    'gamesapps': 'games-apps',
-    'games-and-apps': 'games-apps',
-
-    'events': 'events-plv-design',
-    'event': 'events-plv-design',
-    'plv': 'events-plv-design',
-    'events-plv': 'events-plv-design',
-    'event-plv': 'events-plv-design',
-    'event-plv-design': 'events-plv-design',
-    'events-plv-design': 'events-plv-design',
-    'eventsplvdesign': 'events-plv-design',
-    'events-design': 'events-plv-design',
-    'event-design': 'events-plv-design',
-    'eventplvdesign': 'events-plv-design',
-
-    'product': 'product-design',
-    'product-design': 'product-design'
-  };
-
-  const sequence = ['interactive-website', 'games-apps', 'events-plv-design'];
-  const AUTO_DELAY = 4000;
-  const FADE_SWAP_DELAY = 230;
-  let currentCategory = 'interactive-website';
-  let autoTimer = null;
-  let fadeTimer = null;
-  let autoSwitchStoppedForever = false;
-
-  function normalizeCategory(value){
-    if (!value) return null;
-    const clean = String(value)
-      .trim()
-      .toLowerCase()
-      .replace(/^#/, '')
-      .replace(/^\/+/, '')
-      .replace(/[\/]+/g, '-')
-      .replace(/^artworks[-_/]*/, '')
-      .replace(/^artwork[-_/]*/, '')
-      .replace(/^category[-_/]*/, '')
-      .replace(/^filter[-_/]*/, '')
-      .replace(/[\s_]+/g, '-')
-      .replace(/[^a-z0-9-]/g, '')
-      .replace(/-+/g, '-')
-      .replace(/^-|-$/g, '');
-    return aliases[clean] || (labels[clean] ? clean : null);
-  }
-
-  function getLinkedCategory(){
-    // Static/GitHub Pages safe routes. Examples:
-    // #/event/plv-design, #/games/apps, #/interactive/websites
-    const hash = (window.location.hash || '').replace(/^#/, '');
-    const fromHash = normalizeCategory(hash);
-    if (fromHash) return fromHash;
-
-    // Also accept clean-looking paths only after the page is already served.
-    // On GitHub Pages, the hash links above are the safest share links.
-    const path = (window.location.pathname || '').split('/').filter(Boolean).join('-');
-    const fromPath = normalizeCategory(path);
-    if (fromPath) return fromPath;
-
-    return null;
-  }
-
-  function isArtworkRoute(){
-    const hash = (window.location.hash || '').toLowerCase();
-    const path = (window.location.pathname || '').toLowerCase();
-    return !!getLinkedCategory()
-      || hash.indexOf('artworks') !== -1
-      || hash.indexOf('events') !== -1
-      || hash.indexOf('plv') !== -1
-      || hash.indexOf('games') !== -1
-      || path.indexOf('events') !== -1
-      || path.indexOf('plv') !== -1
-      || path.indexOf('games') !== -1;
-  }
-
-  function scrollToArtworksSoftly(){
-    if (!isArtworkRoute()) return;
-    const section = document.getElementById('artworks');
-    if (!section) return;
-    window.setTimeout(function(){
-      section.scrollIntoView({ behavior: 'auto', block: 'start' });
-    }, 80);
-  }
-
-  function updateShareUrl(category){
-    const route = routeByCategory[category];
-    if (!route) return;
-    try {
-      const cleanBase = window.location.pathname + window.location.search;
-      window.history.pushState({ artworkCategory: category }, '', cleanBase.replace(/\?.*$/, '') + route);
-    } catch(e) {
-      window.location.hash = route.replace(/^#/, '');
-    }
-  }
-
-  function renderArtworkFilter(category){
-    if (!labels[category]) category = 'interactive-website';
-    currentCategory = category;
-
-    const grid = document.querySelector('#artworks .artworks-grid');
-    if (grid) grid.setAttribute('aria-label', labels[category] + ' artworks');
-
-    document.querySelectorAll('#artworks [data-artwork-category]').forEach(function(card){
-      card.hidden = card.getAttribute('data-artwork-category') !== category;
-    });
-
-    const buttonLabel = document.querySelector('#artworksFilterButton > span');
-    if (buttonLabel) buttonLabel.textContent = labels[category];
-
-    document.querySelectorAll('#artworksFilterMenu button[data-artwork-filter]').forEach(function(item){
-      const active = item.getAttribute('data-artwork-filter') === category;
-      item.classList.toggle('is-active', active);
-      item.setAttribute('aria-checked', active ? 'true' : 'false');
-      const check = item.querySelector('.check');
-      if (check) check.textContent = active ? '✓' : '';
-    });
-  }
-
-  function applyArtworkFilter(category, options){
-    options = options || {};
-    if (!labels[category]) category = 'interactive-website';
-    const grid = document.querySelector('#artworks .artworks-grid');
-
-    if (!options.force && category === currentCategory && !options.smooth) return;
-
-    window.clearTimeout(fadeTimer);
-    if (options.smooth && grid && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      grid.classList.add('is-artworks-fading');
-      fadeTimer = window.setTimeout(function(){
-        renderArtworkFilter(category);
-        window.requestAnimationFrame(function(){
-          grid.classList.remove('is-artworks-fading');
-        });
-      }, FADE_SWAP_DELAY);
-    } else {
-      if (grid) grid.classList.remove('is-artworks-fading');
-      renderArtworkFilter(category);
-    }
-  }
-
-  function nextCategory(){
-    const index = sequence.indexOf(currentCategory);
-    return sequence[(index + 1 + sequence.length) % sequence.length] || 'games-apps';
-  }
-
-  function stopAutoSwitchForever(){
-    autoSwitchStoppedForever = true;
-    window.clearInterval(autoTimer);
-    autoTimer = null;
-  }
-
-  function restartAutoSwitch(){
-    window.clearInterval(autoTimer);
-    if (autoSwitchStoppedForever) return;
-    autoTimer = window.setInterval(function(){
-      if (document.hidden || autoSwitchStoppedForever) return;
-      applyArtworkFilter(nextCategory(), { smooth: true });
-    }, AUTO_DELAY);
-  }
-
-  function bindFilter(){
-    const filterButton = document.getElementById('artworksFilterButton');
-    const filterWrap = document.querySelector('#artworks .artworks-filter-wrap');
-
-    if (filterButton && !filterButton.__haykelAutoStopBound) {
-      filterButton.__haykelAutoStopBound = true;
-      filterButton.addEventListener('click', function(){
-        window.setTimeout(function(){
-          if (filterWrap && filterWrap.classList.contains('is-open')) {
-            stopAutoSwitchForever();
-          }
-        }, 0);
-      });
-    }
-
-    document.querySelectorAll('#artworksFilterMenu button[data-artwork-filter]').forEach(function(item){
-      if (item.__haykelFilterBound) return;
-      item.__haykelFilterBound = true;
-      item.addEventListener('click', function(e){
-        if (item.disabled) return;
-        e.preventDefault();
-        stopAutoSwitchForever();
-        const category = item.getAttribute('data-artwork-filter');
-        applyArtworkFilter(category, { smooth: true });
-        updateShareUrl(category);
-      });
-    });
-  }
-
-  function bindGameCards(){
-    document.querySelectorAll('#artworks .artwork-card__action').forEach(function(link){
-      if (link.__haykelActionBound) return;
-      link.__haykelActionBound = true;
-      link.addEventListener('click', function(e){ e.stopPropagation(); });
-    });
-
-    document.querySelectorAll('#artworks .artwork-card--game[data-primary-link]').forEach(function(card){
-      if (card.__haykelGameBound) return;
-      card.__haykelGameBound = true;
-
-      function openPrimary(){
-        const url = card.getAttribute('data-primary-link');
-        if (url) window.open(url, '_blank', 'noopener,noreferrer');
-      }
-
-      card.addEventListener('click', function(e){
-        if (e.target.closest('a')) return;
-        openPrimary();
-      });
-
-      card.addEventListener('keydown', function(e){
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          openPrimary();
-        }
-      });
-    });
-  }
-
-  function init(){
-    bindFilter();
-    bindGameCards();
-
-    const linkedCategory = getLinkedCategory();
-    const active = document.querySelector('#artworksFilterMenu button[data-artwork-filter].is-active');
-    const initial = linkedCategory || (active ? active.getAttribute('data-artwork-filter') : 'interactive-website');
-
-    if (linkedCategory) stopAutoSwitchForever();
-    renderArtworkFilter(labels[initial] ? initial : 'interactive-website');
-    scrollToArtworksSoftly();
-    restartAutoSwitch();
-  }
-
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });
-  else init();
-  window.addEventListener('load', init, { once: true });
-  window.addEventListener('popstate', function(){
-    const linkedCategory = getLinkedCategory();
-    if (linkedCategory) {
-      stopAutoSwitchForever();
-      applyArtworkFilter(linkedCategory, { smooth: true, force: true });
-      scrollToArtworksSoftly();
-    }
-  });
-})();
-</script>
 
 
 
@@ -33033,5 +32727,6 @@ main.hero h1 {
 /* Placeholder cards are not projects and should never reserve a grid row. */
 #artworks .artwork-card--placeholder { display: none !important; }
 </style>
+<script src="./assets-library.js" defer></script>
 </body>
 </html>
