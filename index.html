@@ -32941,5 +32941,41 @@ main.hero h1 {
 }
 </style>
 
+<style id="home-wide-responsive">
+/* Keep the opening composition together on large desktop viewports.
+   The normal desktop and mobile layouts keep their original sizing. */
+@media (min-width: 1500px) and (min-height: 900px) {
+  @supports (zoom: calc(100vw / 1500px)) {
+    body {
+      --home-scale: clamp(1, min(100vw / 1500px, 100svh / 900px), 1.65);
+      --home-offset: clamp(0px, (var(--home-scale) - 1) * 360px, 48px);
+      --home-model-offset: calc(var(--home-offset) * 2 / 3);
+    }
+
+    .page:has(> .container > main.hero) {
+      zoom: var(--home-scale);
+      height: calc(100svh / var(--home-scale));
+    }
+
+    body > header.nav.nav-fixed-overlay {
+      zoom: var(--home-scale);
+    }
+
+    main.hero > .scene:not(.single-swiss-section2) #glbCanvas {
+      width: min(calc(70vw / var(--home-scale)), 960px);
+      height: min(calc(70vh / var(--home-scale)), 620px);
+    }
+
+    /* Anchor the foreground to the portrait instead of to the viewport ends. */
+    main.hero > #heroCopy.editable-copy {
+      translate: var(--s1-left-block-x) calc(var(--s1-left-block-y) - var(--home-offset)) !important;
+    }
+
+    main.hero > .scene:not(.single-swiss-section2) {
+      translate: calc(var(--s1-right-block-x) + var(--home-model-offset)) calc(var(--s1-right-block-y) - var(--home-model-offset)) !important;
+    }
+  }
+}
+</style>
 </body>
 </html>
